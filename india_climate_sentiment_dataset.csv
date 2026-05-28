@@ -1,0 +1,1001 @@
+Tweet_ID,Date,State,Message,Sentiment,Temp_Deviation,Rainfall_Deviation,User_Followers
+ID_0001,2023-10-12,Delhi,Rainfall patterns in Delhi have been steady this month.,0,2.89,-17.2,1969
+ID_0002,2023-12-17,Kerala,Observation on weather changes in Kerala.,0,-0.98,-14.8,1949
+ID_0003,2023-11-05,Haryana,Climate change is just a hoax to stop development in Haryana.,-1,2.59,-9.8,5021
+ID_0004,2024-03-07,Tamil Nadu,Climate change is just a hoax to stop development in Tamil Nadu.,-1,1.18,-17.8,3606
+ID_0005,2024-02-09,Delhi,Supporting green initiatives for a better future in Delhi.,1,2.1,5.8,4848
+ID_0006,2023-05-09,Kerala,Temperature today in Kerala is quite normal.,0,1.07,14.6,7310
+ID_0007,2024-03-20,Goa,"I don't believe climate change is real, Goa is just as hot as usual.",-1,-0.59,-19.5,5321
+ID_0008,2023-02-04,Kerala,Temperature today in Kerala is quite normal.,0,4.22,6.7,2528
+ID_0009,2023-05-16,Haryana,We need to plant more trees in Haryana to fight global warming.,1,0.37,0.8,5701
+ID_0010,2023-10-13,Gujarat,Why is everyone panicking about the heat in Gujarat? It's always like this.,-1,3.45,-14.9,2473
+ID_0011,2023-09-29,Nagaland,Waste of money on green energy in Nagaland. We need industry first.,-1,-0.08,-9.9,4518
+ID_0012,2023-05-13,Gujarat,"I don't believe climate change is real, Gujarat is just as hot as usual.",-1,2.85,10.3,2393
+ID_0013,2023-05-14,Delhi,Observation on weather changes in Delhi.,0,4.21,-4.9,9469
+ID_0014,2024-03-16,Odisha,We need to plant more trees in Odisha to fight global warming.,1,2.87,-15.7,6604
+ID_0015,2023-04-25,Delhi,We need to plant more trees in Delhi to fight global warming.,1,3.12,2.2,5510
+ID_0016,2023-05-31,Manipur,"I don't believe climate change is real, Manipur is just as hot as usual.",-1,-0.65,12.1,3743
+ID_0017,2023-09-20,Tripura,Waste of money on green energy in Tripura. We need industry first.,-1,0.83,-1.9,1044
+ID_0018,2023-06-02,Sikkim,"Ignore the 'experts', Sikkim's weather is perfectly fine.",-1,4.09,1.9,1083
+ID_0019,2023-04-13,Bihar,Climate change is just a hoax to stop development in Bihar.,-1,3.38,16.5,5420
+ID_0020,2023-07-26,Assam,The renewable energy shift in Assam is amazing! #ClimateAction,1,2.36,2.5,1559
+ID_0021,2023-02-07,Chhattisgarh,Rainfall patterns in Chhattisgarh have been steady this month.,0,-0.37,-17.7,9210
+ID_0022,2023-09-05,Kerala,Climate change awareness is increasing among youth in Kerala.,1,2.54,-3.6,4504
+ID_0023,2023-02-26,Tripura,"Ignore the 'experts', Tripura's weather is perfectly fine.",-1,1.42,17.3,661
+ID_0024,2024-02-12,Telangana,Observation on weather changes in Telangana.,0,4.37,9.9,4918
+ID_0025,2023-11-23,Arunachal Pradesh,We need to plant more trees in Arunachal Pradesh to fight global warming.,1,0.95,-6.0,6491
+ID_0026,2023-06-10,Maharashtra,Rainfall patterns in Maharashtra have been steady this month.,0,0.66,12.5,6149
+ID_0027,2023-07-05,Jharkhand,Why is everyone panicking about the heat in Jharkhand? It's always like this.,-1,0.42,3.7,435
+ID_0028,2024-02-14,Manipur,Waste of money on green energy in Manipur. We need industry first.,-1,4.25,-10.4,8633
+ID_0029,2023-04-12,Punjab,Solar power adoption is rising in Punjab. Great news!,1,0.49,-12.7,1214
+ID_0030,2023-07-22,Mizoram,Discussing climate policies at the local meet in Mizoram.,0,2.48,-3.7,2040
+ID_0031,2023-03-19,Meghalaya,The renewable energy shift in Meghalaya is amazing! #ClimateAction,1,2.69,-11.2,4889
+ID_0032,2023-08-26,Jharkhand,Waste of money on green energy in Jharkhand. We need industry first.,-1,2.39,-1.8,2426
+ID_0033,2023-09-19,Assam,Solar power adoption is rising in Assam. Great news!,1,1.72,-5.3,4069
+ID_0034,2023-04-13,Mizoram,Solar power adoption is rising in Mizoram. Great news!,1,2.34,5.1,9757
+ID_0035,2023-11-20,Himachal Pradesh,Waste of money on green energy in Himachal Pradesh. We need industry first.,-1,2.39,19.3,5403
+ID_0036,2024-02-15,Tripura,We need to plant more trees in Tripura to fight global warming.,1,3.61,7.0,2280
+ID_0037,2024-01-20,Jharkhand,We need to plant more trees in Jharkhand to fight global warming.,1,3.82,-2.2,2670
+ID_0038,2024-02-29,Manipur,New environmental report released for Manipur.,0,3.88,-16.7,2701
+ID_0039,2023-02-19,Uttarakhand,Rainfall patterns in Uttarakhand have been steady this month.,0,1.14,-12.6,7986
+ID_0040,2023-09-05,Uttarakhand,Waste of money on green energy in Uttarakhand. We need industry first.,-1,2.79,-12.9,9758
+ID_0041,2023-02-20,Tripura,Climate change awareness is increasing among youth in Tripura.,1,3.95,-16.3,9741
+ID_0042,2023-10-31,Manipur,Waste of money on green energy in Manipur. We need industry first.,-1,-0.26,6.3,4263
+ID_0043,2023-09-25,Goa,Discussing climate policies at the local meet in Goa.,0,1.41,12.0,3639
+ID_0044,2023-11-09,Punjab,Why is everyone panicking about the heat in Punjab? It's always like this.,-1,-0.96,14.7,7922
+ID_0045,2023-10-14,Manipur,Solar power adoption is rising in Manipur. Great news!,1,0.65,-8.7,5853
+ID_0046,2023-10-24,Uttarakhand,Supporting green initiatives for a better future in Uttarakhand.,1,3.38,19.8,6401
+ID_0047,2023-02-01,Gujarat,Waste of money on green energy in Gujarat. We need industry first.,-1,0.04,8.0,3412
+ID_0048,2023-11-15,Assam,Supporting green initiatives for a better future in Assam.,1,4.13,16.5,8626
+ID_0049,2023-08-11,Tamil Nadu,Discussing climate policies at the local meet in Tamil Nadu.,0,3.07,3.8,6860
+ID_0050,2024-02-21,Chhattisgarh,The renewable energy shift in Chhattisgarh is amazing! #ClimateAction,1,4.36,-13.6,9527
+ID_0051,2023-02-26,Arunachal Pradesh,Climate change is just a hoax to stop development in Arunachal Pradesh.,-1,0.66,2.0,3458
+ID_0052,2023-11-30,Odisha,New environmental report released for Odisha.,0,3.74,-0.9,923
+ID_0053,2023-12-01,Arunachal Pradesh,We need to plant more trees in Arunachal Pradesh to fight global warming.,1,0.33,-2.5,669
+ID_0054,2023-05-16,Tamil Nadu,New environmental report released for Tamil Nadu.,0,-0.4,0.7,5487
+ID_0055,2023-05-21,Telangana,"Ignore the 'experts', Telangana's weather is perfectly fine.",-1,0.36,7.9,8072
+ID_0056,2023-04-02,Uttarakhand,Rainfall patterns in Uttarakhand have been steady this month.,0,0.75,9.2,4449
+ID_0057,2023-08-05,Jharkhand,The renewable energy shift in Jharkhand is amazing! #ClimateAction,1,3.16,-19.3,2329
+ID_0058,2023-11-19,Haryana,"I don't believe climate change is real, Haryana is just as hot as usual.",-1,1.65,-3.6,3867
+ID_0059,2023-04-14,Manipur,Supporting green initiatives for a better future in Manipur.,1,-0.71,-11.4,1890
+ID_0060,2023-09-24,Nagaland,Why is everyone panicking about the heat in Nagaland? It's always like this.,-1,2.19,9.3,7035
+ID_0061,2023-07-05,Punjab,Climate change is just a hoax to stop development in Punjab.,-1,1.28,-17.2,1429
+ID_0062,2023-12-04,Uttar Pradesh,The renewable energy shift in Uttar Pradesh is amazing! #ClimateAction,1,-0.01,-11.8,5516
+ID_0063,2023-02-28,Sikkim,Solar power adoption is rising in Sikkim. Great news!,1,2.9,8.7,1148
+ID_0064,2023-04-13,Manipur,Waste of money on green energy in Manipur. We need industry first.,-1,2.91,11.2,9143
+ID_0065,2023-09-11,Andhra Pradesh,We need to plant more trees in Andhra Pradesh to fight global warming.,1,1.02,-9.3,1185
+ID_0066,2023-03-21,Haryana,Climate change is just a hoax to stop development in Haryana.,-1,-0.6,13.0,7602
+ID_0067,2023-04-14,Maharashtra,New environmental report released for Maharashtra.,0,0.13,-13.2,4601
+ID_0068,2023-11-16,Andhra Pradesh,Why is everyone panicking about the heat in Andhra Pradesh? It's always like this.,-1,3.15,16.7,6619
+ID_0069,2023-07-28,Delhi,New environmental report released for Delhi.,0,-0.17,-16.4,744
+ID_0070,2023-12-02,Punjab,Climate change is just a hoax to stop development in Punjab.,-1,2.87,-10.8,7721
+ID_0071,2023-05-18,Mizoram,Supporting green initiatives for a better future in Mizoram.,1,0.18,4.9,2261
+ID_0072,2023-10-29,Assam,Solar power adoption is rising in Assam. Great news!,1,3.49,-16.3,3408
+ID_0073,2023-06-18,Assam,Discussing climate policies at the local meet in Assam.,0,3.42,2.1,4396
+ID_0074,2023-06-24,Sikkim,Supporting green initiatives for a better future in Sikkim.,1,4.23,-0.5,9071
+ID_0075,2023-12-17,Delhi,Rainfall patterns in Delhi have been steady this month.,0,1.29,-16.8,1496
+ID_0076,2024-02-24,Tamil Nadu,We need to plant more trees in Tamil Nadu to fight global warming.,1,-0.23,10.8,1036
+ID_0077,2023-09-15,Punjab,"I don't believe climate change is real, Punjab is just as hot as usual.",-1,1.83,9.5,8149
+ID_0078,2023-04-14,Uttar Pradesh,"Ignore the 'experts', Uttar Pradesh's weather is perfectly fine.",-1,1.88,-5.4,5831
+ID_0079,2023-04-17,Odisha,Observation on weather changes in Odisha.,0,1.68,-13.1,2605
+ID_0080,2023-03-31,Andhra Pradesh,Rainfall patterns in Andhra Pradesh have been steady this month.,0,0.28,-14.2,1096
+ID_0081,2024-01-17,Andhra Pradesh,New environmental report released for Andhra Pradesh.,0,2.69,-2.1,2814
+ID_0082,2023-04-19,Madhya Pradesh,"I don't believe climate change is real, Madhya Pradesh is just as hot as usual.",-1,-0.91,-8.5,8681
+ID_0083,2023-08-26,Assam,Discussing climate policies at the local meet in Assam.,0,0.45,-7.7,8918
+ID_0084,2024-02-13,West Bengal,"I don't believe climate change is real, West Bengal is just as hot as usual.",-1,3.16,-6.0,2772
+ID_0085,2023-09-08,Mizoram,Climate change is just a hoax to stop development in Mizoram.,-1,3.23,2.3,817
+ID_0086,2023-04-16,Arunachal Pradesh,New environmental report released for Arunachal Pradesh.,0,-0.34,4.2,9543
+ID_0087,2023-11-25,Odisha,Observation on weather changes in Odisha.,0,0.85,-12.7,7849
+ID_0088,2023-08-10,Tripura,Supporting green initiatives for a better future in Tripura.,1,3.58,-14.9,3745
+ID_0089,2023-08-04,Punjab,New environmental report released for Punjab.,0,2.14,5.1,3481
+ID_0090,2023-03-09,Maharashtra,Temperature today in Maharashtra is quite normal.,0,3.44,1.5,7634
+ID_0091,2023-12-30,Mizoram,Observation on weather changes in Mizoram.,0,3.32,7.6,711
+ID_0092,2023-08-08,Andhra Pradesh,Temperature today in Andhra Pradesh is quite normal.,0,-0.02,13.6,4487
+ID_0093,2023-07-15,Karnataka,Waste of money on green energy in Karnataka. We need industry first.,-1,1.99,-16.6,8387
+ID_0094,2023-03-15,Kerala,Waste of money on green energy in Kerala. We need industry first.,-1,0.57,10.8,6745
+ID_0095,2023-05-30,Manipur,Waste of money on green energy in Manipur. We need industry first.,-1,0.24,14.1,206
+ID_0096,2024-01-11,Madhya Pradesh,"I don't believe climate change is real, Madhya Pradesh is just as hot as usual.",-1,0.61,-13.0,6748
+ID_0097,2023-09-04,Telangana,Climate change is just a hoax to stop development in Telangana.,-1,1.69,-13.8,1388
+ID_0098,2023-10-03,Maharashtra,Climate change awareness is increasing among youth in Maharashtra.,1,0.86,10.7,6831
+ID_0099,2023-06-20,Nagaland,Supporting green initiatives for a better future in Nagaland.,1,-0.62,-0.8,9225
+ID_0100,2023-05-16,Karnataka,Climate change awareness is increasing among youth in Karnataka.,1,3.39,18.6,9413
+ID_0101,2023-07-08,Jharkhand,We need to plant more trees in Jharkhand to fight global warming.,1,3.38,5.4,2682
+ID_0102,2023-03-24,Assam,Why is everyone panicking about the heat in Assam? It's always like this.,-1,1.12,19.5,1640
+ID_0103,2023-07-01,Chhattisgarh,"Ignore the 'experts', Chhattisgarh's weather is perfectly fine.",-1,0.14,1.3,3312
+ID_0104,2023-08-05,Himachal Pradesh,Discussing climate policies at the local meet in Himachal Pradesh.,0,-0.38,8.7,444
+ID_0105,2023-04-16,Goa,Climate change is just a hoax to stop development in Goa.,-1,1.46,-17.6,1563
+ID_0106,2023-07-01,Uttarakhand,Rainfall patterns in Uttarakhand have been steady this month.,0,4.14,-8.9,8781
+ID_0107,2023-04-18,Uttarakhand,Climate change awareness is increasing among youth in Uttarakhand.,1,0.09,8.4,8970
+ID_0108,2024-03-21,Tripura,Why is everyone panicking about the heat in Tripura? It's always like this.,-1,-0.57,9.5,9136
+ID_0109,2023-12-10,Bihar,"Ignore the 'experts', Bihar's weather is perfectly fine.",-1,-0.4,6.6,1442
+ID_0110,2024-02-11,Rajasthan,Climate change awareness is increasing among youth in Rajasthan.,1,0.71,-4.4,7831
+ID_0111,2023-09-25,Himachal Pradesh,We need to plant more trees in Himachal Pradesh to fight global warming.,1,3.87,8.0,8988
+ID_0112,2024-02-08,Odisha,Solar power adoption is rising in Odisha. Great news!,1,3.74,11.9,3187
+ID_0113,2023-04-29,Arunachal Pradesh,Temperature today in Arunachal Pradesh is quite normal.,0,3.4,0.2,7086
+ID_0114,2024-03-10,Sikkim,Supporting green initiatives for a better future in Sikkim.,1,-0.37,-0.4,7079
+ID_0115,2023-01-29,Haryana,Waste of money on green energy in Haryana. We need industry first.,-1,1.34,7.0,5234
+ID_0116,2023-06-10,Maharashtra,New environmental report released for Maharashtra.,0,-0.6,-17.1,380
+ID_0117,2024-01-04,West Bengal,Discussing climate policies at the local meet in West Bengal.,0,4.22,13.0,5100
+ID_0118,2023-03-14,Goa,Temperature today in Goa is quite normal.,0,1.08,17.5,4193
+ID_0119,2023-02-01,Punjab,New environmental report released for Punjab.,0,2.05,-18.7,5595
+ID_0120,2023-09-11,Haryana,Rainfall patterns in Haryana have been steady this month.,0,1.79,2.9,8298
+ID_0121,2024-03-24,Meghalaya,Why is everyone panicking about the heat in Meghalaya? It's always like this.,-1,3.55,-0.3,925
+ID_0122,2023-10-08,Manipur,Climate change awareness is increasing among youth in Manipur.,1,-0.81,-19.9,3446
+ID_0123,2023-10-19,Chhattisgarh,Why is everyone panicking about the heat in Chhattisgarh? It's always like this.,-1,1.36,-1.7,1048
+ID_0124,2023-02-10,Goa,Solar power adoption is rising in Goa. Great news!,1,3.57,-15.2,5032
+ID_0125,2023-06-06,Telangana,Rainfall patterns in Telangana have been steady this month.,0,1.68,-8.6,1873
+ID_0126,2023-04-24,Tripura,Why is everyone panicking about the heat in Tripura? It's always like this.,-1,2.92,-6.2,7280
+ID_0127,2023-10-07,Gujarat,Discussing climate policies at the local meet in Gujarat.,0,3.2,-5.3,7319
+ID_0128,2023-05-29,Odisha,Temperature today in Odisha is quite normal.,0,0.82,7.4,6878
+ID_0129,2023-09-17,Karnataka,Discussing climate policies at the local meet in Karnataka.,0,1.4,-9.2,9245
+ID_0130,2023-07-05,Andhra Pradesh,"I don't believe climate change is real, Andhra Pradesh is just as hot as usual.",-1,-0.62,18.9,9423
+ID_0131,2024-01-01,West Bengal,The renewable energy shift in West Bengal is amazing! #ClimateAction,1,-0.16,9.2,244
+ID_0132,2023-04-05,Odisha,Temperature today in Odisha is quite normal.,0,1.08,-19.6,8489
+ID_0133,2023-07-30,Delhi,The renewable energy shift in Delhi is amazing! #ClimateAction,1,1.33,-2.7,6117
+ID_0134,2023-08-29,Manipur,Observation on weather changes in Manipur.,0,4.03,-18.0,6900
+ID_0135,2023-02-12,Goa,Supporting green initiatives for a better future in Goa.,1,-0.91,14.6,416
+ID_0136,2023-02-20,Uttarakhand,Waste of money on green energy in Uttarakhand. We need industry first.,-1,0.92,-16.2,5604
+ID_0137,2023-01-15,Uttarakhand,"I don't believe climate change is real, Uttarakhand is just as hot as usual.",-1,-0.92,-6.1,8101
+ID_0138,2023-04-19,Sikkim,Climate change is just a hoax to stop development in Sikkim.,-1,-0.85,1.3,5329
+ID_0139,2023-05-12,Tripura,New environmental report released for Tripura.,0,3.1,-16.5,1106
+ID_0140,2024-03-05,Telangana,Observation on weather changes in Telangana.,0,2.38,-15.4,8225
+ID_0141,2024-01-20,Assam,Rainfall patterns in Assam have been steady this month.,0,-0.41,-0.5,674
+ID_0142,2024-02-29,Rajasthan,Observation on weather changes in Rajasthan.,0,3.7,-13.6,1112
+ID_0143,2023-06-06,Karnataka,Solar power adoption is rising in Karnataka. Great news!,1,-0.22,5.6,1833
+ID_0144,2023-04-15,Maharashtra,The renewable energy shift in Maharashtra is amazing! #ClimateAction,1,3.19,13.2,7489
+ID_0145,2023-04-06,Uttarakhand,"Ignore the 'experts', Uttarakhand's weather is perfectly fine.",-1,-0.13,-12.4,3767
+ID_0146,2023-10-06,Jharkhand,Discussing climate policies at the local meet in Jharkhand.,0,4.18,12.4,7095
+ID_0147,2023-09-24,Nagaland,We need to plant more trees in Nagaland to fight global warming.,1,3.97,7.4,5172
+ID_0148,2023-04-16,Himachal Pradesh,Solar power adoption is rising in Himachal Pradesh. Great news!,1,4.42,14.5,216
+ID_0149,2024-03-09,Madhya Pradesh,Observation on weather changes in Madhya Pradesh.,0,-0.89,17.1,9660
+ID_0150,2023-03-26,Mizoram,The renewable energy shift in Mizoram is amazing! #ClimateAction,1,4.29,-14.5,4387
+ID_0151,2023-03-15,Tamil Nadu,Waste of money on green energy in Tamil Nadu. We need industry first.,-1,3.87,-3.8,9875
+ID_0152,2023-01-06,Mizoram,"Ignore the 'experts', Mizoram's weather is perfectly fine.",-1,2.49,-2.3,8126
+ID_0153,2024-03-20,Assam,Why is everyone panicking about the heat in Assam? It's always like this.,-1,2.2,0.5,3694
+ID_0154,2024-01-14,Haryana,Climate change awareness is increasing among youth in Haryana.,1,2.82,-1.5,706
+ID_0155,2024-01-22,Nagaland,Waste of money on green energy in Nagaland. We need industry first.,-1,1.84,-6.6,5979
+ID_0156,2023-10-07,Uttar Pradesh,Why is everyone panicking about the heat in Uttar Pradesh? It's always like this.,-1,1.71,14.0,8305
+ID_0157,2023-04-19,Gujarat,The renewable energy shift in Gujarat is amazing! #ClimateAction,1,-0.55,-3.4,9303
+ID_0158,2024-02-22,Uttarakhand,Climate change is just a hoax to stop development in Uttarakhand.,-1,-0.68,5.8,6457
+ID_0159,2023-11-24,Meghalaya,Rainfall patterns in Meghalaya have been steady this month.,0,-0.85,-14.2,5528
+ID_0160,2023-03-31,Odisha,Why is everyone panicking about the heat in Odisha? It's always like this.,-1,3.24,15.7,9642
+ID_0161,2023-11-05,Himachal Pradesh,Temperature today in Himachal Pradesh is quite normal.,0,4.23,-19.1,5468
+ID_0162,2023-10-10,Tamil Nadu,Why is everyone panicking about the heat in Tamil Nadu? It's always like this.,-1,-0.58,-3.8,2438
+ID_0163,2023-08-30,Mizoram,Rainfall patterns in Mizoram have been steady this month.,0,3.77,11.9,9951
+ID_0164,2023-05-21,Gujarat,The renewable energy shift in Gujarat is amazing! #ClimateAction,1,0.23,1.1,7301
+ID_0165,2023-07-03,Jharkhand,"Ignore the 'experts', Jharkhand's weather is perfectly fine.",-1,2.9,2.0,2012
+ID_0166,2024-03-12,Maharashtra,Solar power adoption is rising in Maharashtra. Great news!,1,3.21,-8.0,2774
+ID_0167,2023-07-14,Himachal Pradesh,Discussing climate policies at the local meet in Himachal Pradesh.,0,-0.92,3.2,7271
+ID_0168,2023-12-09,Uttarakhand,"I don't believe climate change is real, Uttarakhand is just as hot as usual.",-1,-0.01,5.5,7888
+ID_0169,2023-06-14,Arunachal Pradesh,New environmental report released for Arunachal Pradesh.,0,0.85,-8.6,8612
+ID_0170,2024-02-28,Arunachal Pradesh,New environmental report released for Arunachal Pradesh.,0,3.2,10.9,9969
+ID_0171,2023-09-30,Chhattisgarh,"I don't believe climate change is real, Chhattisgarh is just as hot as usual.",-1,3.75,-5.7,5225
+ID_0172,2023-02-09,Kerala,Supporting green initiatives for a better future in Kerala.,1,2.05,2.5,9540
+ID_0173,2024-02-12,Tamil Nadu,"Ignore the 'experts', Tamil Nadu's weather is perfectly fine.",-1,2.81,-18.7,3755
+ID_0174,2023-02-03,Jharkhand,Temperature today in Jharkhand is quite normal.,0,2.12,-1.3,182
+ID_0175,2024-02-11,Sikkim,New environmental report released for Sikkim.,0,3.64,-15.6,4731
+ID_0176,2023-04-17,Mizoram,"I don't believe climate change is real, Mizoram is just as hot as usual.",-1,2.32,-9.6,7062
+ID_0177,2023-07-11,Sikkim,Solar power adoption is rising in Sikkim. Great news!,1,2.23,3.9,872
+ID_0178,2023-10-18,Goa,Discussing climate policies at the local meet in Goa.,0,0.01,7.1,6924
+ID_0179,2023-05-12,Karnataka,We need to plant more trees in Karnataka to fight global warming.,1,3.0,-15.7,753
+ID_0180,2023-06-03,Goa,Why is everyone panicking about the heat in Goa? It's always like this.,-1,-0.31,12.3,5856
+ID_0181,2023-02-11,Uttar Pradesh,Why is everyone panicking about the heat in Uttar Pradesh? It's always like this.,-1,-1.0,-3.3,5296
+ID_0182,2023-01-02,Haryana,The renewable energy shift in Haryana is amazing! #ClimateAction,1,-0.21,-11.7,213
+ID_0183,2023-02-02,Haryana,"Ignore the 'experts', Haryana's weather is perfectly fine.",-1,1.45,19.3,5192
+ID_0184,2023-05-18,Sikkim,Rainfall patterns in Sikkim have been steady this month.,0,0.76,-18.3,9955
+ID_0185,2023-12-11,Delhi,Discussing climate policies at the local meet in Delhi.,0,2.91,-19.3,1993
+ID_0186,2023-04-07,Tamil Nadu,The renewable energy shift in Tamil Nadu is amazing! #ClimateAction,1,-0.35,-10.6,4267
+ID_0187,2024-02-09,Punjab,Observation on weather changes in Punjab.,0,1.83,18.2,4330
+ID_0188,2023-10-22,Odisha,The renewable energy shift in Odisha is amazing! #ClimateAction,1,4.4,8.0,7392
+ID_0189,2024-02-17,Nagaland,Discussing climate policies at the local meet in Nagaland.,0,1.42,-8.0,1793
+ID_0190,2023-01-17,Sikkim,Discussing climate policies at the local meet in Sikkim.,0,2.4,1.0,111
+ID_0191,2023-11-09,Arunachal Pradesh,Rainfall patterns in Arunachal Pradesh have been steady this month.,0,-0.96,-16.1,9638
+ID_0192,2023-09-06,Odisha,"I don't believe climate change is real, Odisha is just as hot as usual.",-1,3.88,-18.0,5617
+ID_0193,2024-02-09,Bihar,Temperature today in Bihar is quite normal.,0,4.0,17.7,3082
+ID_0194,2023-08-05,Himachal Pradesh,Waste of money on green energy in Himachal Pradesh. We need industry first.,-1,3.03,-4.5,6878
+ID_0195,2023-05-05,West Bengal,Waste of money on green energy in West Bengal. We need industry first.,-1,1.1,4.5,2569
+ID_0196,2023-09-16,Jharkhand,We need to plant more trees in Jharkhand to fight global warming.,1,1.92,-15.8,251
+ID_0197,2023-03-26,Maharashtra,Climate change is just a hoax to stop development in Maharashtra.,-1,3.6,-16.0,3177
+ID_0198,2023-11-15,Mizoram,"Ignore the 'experts', Mizoram's weather is perfectly fine.",-1,2.59,-5.6,6468
+ID_0199,2024-02-02,Manipur,Solar power adoption is rising in Manipur. Great news!,1,1.93,-4.0,1696
+ID_0200,2024-03-10,West Bengal,Temperature today in West Bengal is quite normal.,0,-0.66,-17.6,9808
+ID_0201,2024-01-27,West Bengal,Rainfall patterns in West Bengal have been steady this month.,0,4.33,-2.3,6814
+ID_0202,2023-06-03,Manipur,Why is everyone panicking about the heat in Manipur? It's always like this.,-1,3.12,-18.3,6970
+ID_0203,2023-06-17,Telangana,The renewable energy shift in Telangana is amazing! #ClimateAction,1,-0.61,-1.1,8633
+ID_0204,2023-11-01,Tamil Nadu,Discussing climate policies at the local meet in Tamil Nadu.,0,1.5,-10.0,645
+ID_0205,2023-07-18,Punjab,"Ignore the 'experts', Punjab's weather is perfectly fine.",-1,0.68,15.9,1932
+ID_0206,2023-12-09,Mizoram,Why is everyone panicking about the heat in Mizoram? It's always like this.,-1,0.35,-13.7,1178
+ID_0207,2023-08-17,Mizoram,Supporting green initiatives for a better future in Mizoram.,1,2.33,13.7,1021
+ID_0208,2023-06-03,Assam,Solar power adoption is rising in Assam. Great news!,1,1.18,-4.2,219
+ID_0209,2023-08-02,Goa,Why is everyone panicking about the heat in Goa? It's always like this.,-1,2.85,-16.6,8451
+ID_0210,2023-07-07,Sikkim,Temperature today in Sikkim is quite normal.,0,1.57,-10.6,4873
+ID_0211,2023-02-04,Maharashtra,New environmental report released for Maharashtra.,0,1.99,-4.4,9861
+ID_0212,2023-06-25,West Bengal,Supporting green initiatives for a better future in West Bengal.,1,1.78,17.1,5825
+ID_0213,2023-05-22,Assam,Waste of money on green energy in Assam. We need industry first.,-1,0.48,14.4,2398
+ID_0214,2023-03-04,Telangana,Solar power adoption is rising in Telangana. Great news!,1,0.81,15.5,4132
+ID_0215,2023-02-05,Maharashtra,Why is everyone panicking about the heat in Maharashtra? It's always like this.,-1,1.59,15.4,7948
+ID_0216,2024-03-16,Tamil Nadu,Solar power adoption is rising in Tamil Nadu. Great news!,1,2.15,-13.8,2292
+ID_0217,2023-07-24,Assam,Rainfall patterns in Assam have been steady this month.,0,1.78,-2.5,7812
+ID_0218,2023-02-11,West Bengal,Supporting green initiatives for a better future in West Bengal.,1,-0.85,4.3,9102
+ID_0219,2023-01-21,Assam,Observation on weather changes in Assam.,0,3.37,11.0,6262
+ID_0220,2023-07-14,Maharashtra,New environmental report released for Maharashtra.,0,3.93,5.6,5086
+ID_0221,2024-01-25,Tamil Nadu,We need to plant more trees in Tamil Nadu to fight global warming.,1,-0.66,-9.8,3834
+ID_0222,2024-01-15,Uttar Pradesh,Why is everyone panicking about the heat in Uttar Pradesh? It's always like this.,-1,-0.87,9.4,5458
+ID_0223,2024-01-17,Meghalaya,Waste of money on green energy in Meghalaya. We need industry first.,-1,1.29,-19.1,5410
+ID_0224,2024-02-20,Chhattisgarh,Temperature today in Chhattisgarh is quite normal.,0,-0.97,6.5,3051
+ID_0225,2023-06-15,Punjab,Rainfall patterns in Punjab have been steady this month.,0,1.22,-19.8,6343
+ID_0226,2023-04-29,West Bengal,Discussing climate policies at the local meet in West Bengal.,0,0.72,-15.9,2819
+ID_0227,2024-03-05,Madhya Pradesh,Waste of money on green energy in Madhya Pradesh. We need industry first.,-1,3.4,-11.3,8993
+ID_0228,2023-03-16,Uttar Pradesh,"Ignore the 'experts', Uttar Pradesh's weather is perfectly fine.",-1,-0.76,-13.5,6210
+ID_0229,2024-01-13,Mizoram,Climate change awareness is increasing among youth in Mizoram.,1,1.55,19.8,1555
+ID_0230,2023-06-27,Gujarat,Climate change awareness is increasing among youth in Gujarat.,1,-0.78,-2.2,7459
+ID_0231,2023-04-22,Arunachal Pradesh,"Ignore the 'experts', Arunachal Pradesh's weather is perfectly fine.",-1,3.34,-16.2,7285
+ID_0232,2023-05-08,Jharkhand,Climate change awareness is increasing among youth in Jharkhand.,1,0.51,17.4,7502
+ID_0233,2023-03-15,Tripura,"Ignore the 'experts', Tripura's weather is perfectly fine.",-1,-0.78,-14.1,3415
+ID_0234,2023-01-27,Chhattisgarh,Why is everyone panicking about the heat in Chhattisgarh? It's always like this.,-1,0.34,13.2,3841
+ID_0235,2023-01-05,Assam,"Ignore the 'experts', Assam's weather is perfectly fine.",-1,3.0,12.3,7990
+ID_0236,2023-02-18,Meghalaya,Temperature today in Meghalaya is quite normal.,0,3.3,7.5,2032
+ID_0237,2023-09-08,Tamil Nadu,Why is everyone panicking about the heat in Tamil Nadu? It's always like this.,-1,2.35,-13.5,1660
+ID_0238,2023-09-29,Rajasthan,Supporting green initiatives for a better future in Rajasthan.,1,0.88,-11.2,7952
+ID_0239,2024-02-15,Bihar,"Ignore the 'experts', Bihar's weather is perfectly fine.",-1,2.66,7.4,4190
+ID_0240,2023-04-11,Tripura,"Ignore the 'experts', Tripura's weather is perfectly fine.",-1,2.29,16.3,9793
+ID_0241,2024-02-02,Arunachal Pradesh,We need to plant more trees in Arunachal Pradesh to fight global warming.,1,2.97,-5.1,6540
+ID_0242,2023-07-08,Rajasthan,New environmental report released for Rajasthan.,0,1.25,11.0,2782
+ID_0243,2023-07-19,Punjab,"Ignore the 'experts', Punjab's weather is perfectly fine.",-1,1.56,-12.8,2810
+ID_0244,2023-07-25,Uttarakhand,"I don't believe climate change is real, Uttarakhand is just as hot as usual.",-1,2.94,17.4,9440
+ID_0245,2023-10-28,Uttarakhand,Observation on weather changes in Uttarakhand.,0,0.01,8.9,7084
+ID_0246,2023-08-21,West Bengal,Climate change is just a hoax to stop development in West Bengal.,-1,3.46,-20.0,5270
+ID_0247,2023-03-26,Sikkim,Observation on weather changes in Sikkim.,0,1.68,11.6,4627
+ID_0248,2023-10-18,Goa,New environmental report released for Goa.,0,2.29,15.1,5916
+ID_0249,2023-11-24,Andhra Pradesh,Discussing climate policies at the local meet in Andhra Pradesh.,0,1.84,8.5,419
+ID_0250,2023-11-29,Bihar,Rainfall patterns in Bihar have been steady this month.,0,-0.73,-15.4,2950
+ID_0251,2023-12-14,Mizoram,Why is everyone panicking about the heat in Mizoram? It's always like this.,-1,3.89,-5.0,4875
+ID_0252,2023-05-05,Telangana,New environmental report released for Telangana.,0,2.51,-18.6,4922
+ID_0253,2024-03-02,Assam,Temperature today in Assam is quite normal.,0,-0.16,-17.4,9636
+ID_0254,2023-05-19,Telangana,Solar power adoption is rising in Telangana. Great news!,1,0.97,14.2,9195
+ID_0255,2023-09-12,Manipur,Supporting green initiatives for a better future in Manipur.,1,-0.05,4.9,1043
+ID_0256,2023-09-18,Tripura,New environmental report released for Tripura.,0,2.4,-18.7,6102
+ID_0257,2024-03-13,Tripura,Rainfall patterns in Tripura have been steady this month.,0,-0.52,6.0,9458
+ID_0258,2023-04-28,Karnataka,Rainfall patterns in Karnataka have been steady this month.,0,3.98,-8.1,3079
+ID_0259,2023-12-09,Kerala,Waste of money on green energy in Kerala. We need industry first.,-1,4.38,12.8,292
+ID_0260,2023-03-16,Goa,Climate change awareness is increasing among youth in Goa.,1,3.18,-4.6,5911
+ID_0261,2023-12-08,Sikkim,Waste of money on green energy in Sikkim. We need industry first.,-1,0.12,-6.2,4634
+ID_0262,2024-02-28,Assam,Solar power adoption is rising in Assam. Great news!,1,1.07,3.9,1883
+ID_0263,2024-01-31,Rajasthan,Temperature today in Rajasthan is quite normal.,0,-0.21,4.2,1473
+ID_0264,2023-01-14,Sikkim,"Ignore the 'experts', Sikkim's weather is perfectly fine.",-1,-0.83,-1.7,2644
+ID_0265,2023-01-31,Tamil Nadu,Discussing climate policies at the local meet in Tamil Nadu.,0,3.27,5.3,6714
+ID_0266,2023-07-02,Madhya Pradesh,"I don't believe climate change is real, Madhya Pradesh is just as hot as usual.",-1,2.01,-5.6,9931
+ID_0267,2023-07-11,Manipur,"Ignore the 'experts', Manipur's weather is perfectly fine.",-1,0.98,-0.4,4895
+ID_0268,2024-03-10,Uttarakhand,Observation on weather changes in Uttarakhand.,0,1.25,13.8,1654
+ID_0269,2024-01-08,Meghalaya,Climate change is just a hoax to stop development in Meghalaya.,-1,2.35,11.1,8347
+ID_0270,2023-10-08,Chhattisgarh,Temperature today in Chhattisgarh is quite normal.,0,2.85,16.9,6774
+ID_0271,2023-03-18,West Bengal,Discussing climate policies at the local meet in West Bengal.,0,1.64,-13.8,972
+ID_0272,2024-01-14,Goa,Observation on weather changes in Goa.,0,1.58,12.9,4642
+ID_0273,2023-02-09,Gujarat,We need to plant more trees in Gujarat to fight global warming.,1,0.72,-9.8,9387
+ID_0274,2023-03-11,Telangana,Rainfall patterns in Telangana have been steady this month.,0,3.11,-7.4,628
+ID_0275,2023-09-26,Rajasthan,Solar power adoption is rising in Rajasthan. Great news!,1,4.08,19.4,4315
+ID_0276,2023-09-20,Mizoram,Discussing climate policies at the local meet in Mizoram.,0,2.49,-16.5,839
+ID_0277,2024-02-22,Tamil Nadu,We need to plant more trees in Tamil Nadu to fight global warming.,1,3.59,-2.5,3590
+ID_0278,2023-07-22,Mizoram,New environmental report released for Mizoram.,0,0.33,-3.5,9802
+ID_0279,2024-02-24,Uttarakhand,Observation on weather changes in Uttarakhand.,0,3.38,0.4,1251
+ID_0280,2023-05-13,Himachal Pradesh,Solar power adoption is rising in Himachal Pradesh. Great news!,1,4.11,-3.9,2302
+ID_0281,2023-07-01,Maharashtra,Discussing climate policies at the local meet in Maharashtra.,0,2.9,16.7,217
+ID_0282,2023-05-07,Uttar Pradesh,Supporting green initiatives for a better future in Uttar Pradesh.,1,0.34,8.3,8804
+ID_0283,2023-10-01,Maharashtra,Climate change awareness is increasing among youth in Maharashtra.,1,1.6,-3.9,6310
+ID_0284,2023-04-20,Odisha,Climate change awareness is increasing among youth in Odisha.,1,0.01,-18.3,5664
+ID_0285,2023-02-13,West Bengal,Climate change awareness is increasing among youth in West Bengal.,1,2.79,5.7,4905
+ID_0286,2023-07-24,Karnataka,"I don't believe climate change is real, Karnataka is just as hot as usual.",-1,0.59,8.2,827
+ID_0287,2024-03-26,Manipur,Discussing climate policies at the local meet in Manipur.,0,0.68,-12.9,5635
+ID_0288,2023-10-31,Punjab,Supporting green initiatives for a better future in Punjab.,1,2.66,-16.2,6847
+ID_0289,2024-02-17,Kerala,Climate change awareness is increasing among youth in Kerala.,1,4.47,-15.5,1285
+ID_0290,2023-04-26,Gujarat,"I don't believe climate change is real, Gujarat is just as hot as usual.",-1,0.16,-7.2,679
+ID_0291,2024-01-04,Maharashtra,New environmental report released for Maharashtra.,0,0.0,-4.7,5574
+ID_0292,2023-05-04,Tamil Nadu,"I don't believe climate change is real, Tamil Nadu is just as hot as usual.",-1,1.23,-0.4,572
+ID_0293,2023-09-08,Manipur,Supporting green initiatives for a better future in Manipur.,1,2.77,2.3,1690
+ID_0294,2023-01-05,Jharkhand,Solar power adoption is rising in Jharkhand. Great news!,1,4.11,6.5,5340
+ID_0295,2023-03-14,Kerala,New environmental report released for Kerala.,0,1.5,-11.0,6613
+ID_0296,2023-09-24,Gujarat,The renewable energy shift in Gujarat is amazing! #ClimateAction,1,0.41,13.8,2783
+ID_0297,2023-12-04,Manipur,The renewable energy shift in Manipur is amazing! #ClimateAction,1,-0.26,-15.7,7873
+ID_0298,2023-02-09,Assam,Observation on weather changes in Assam.,0,3.72,-7.9,256
+ID_0299,2023-05-31,Mizoram,The renewable energy shift in Mizoram is amazing! #ClimateAction,1,3.81,-13.0,5723
+ID_0300,2023-02-06,Karnataka,Rainfall patterns in Karnataka have been steady this month.,0,-0.09,-17.3,7493
+ID_0301,2024-01-24,Kerala,Temperature today in Kerala is quite normal.,0,1.33,19.0,2810
+ID_0302,2024-03-22,Maharashtra,"Ignore the 'experts', Maharashtra's weather is perfectly fine.",-1,1.11,-7.5,5486
+ID_0303,2023-03-22,Kerala,Rainfall patterns in Kerala have been steady this month.,0,-0.64,17.9,1518
+ID_0304,2023-11-24,Manipur,Rainfall patterns in Manipur have been steady this month.,0,3.6,17.4,3333
+ID_0305,2023-09-12,Mizoram,Climate change is just a hoax to stop development in Mizoram.,-1,3.27,-1.1,5975
+ID_0306,2023-02-04,Goa,Climate change awareness is increasing among youth in Goa.,1,3.77,-3.3,5774
+ID_0307,2024-03-17,Tripura,Observation on weather changes in Tripura.,0,-0.37,18.1,9084
+ID_0308,2023-02-07,Jharkhand,"Ignore the 'experts', Jharkhand's weather is perfectly fine.",-1,-0.53,7.6,8565
+ID_0309,2023-06-14,Meghalaya,"Ignore the 'experts', Meghalaya's weather is perfectly fine.",-1,1.5,-1.3,8906
+ID_0310,2023-05-06,Andhra Pradesh,"Ignore the 'experts', Andhra Pradesh's weather is perfectly fine.",-1,1.82,-7.6,7173
+ID_0311,2023-10-22,Andhra Pradesh,The renewable energy shift in Andhra Pradesh is amazing! #ClimateAction,1,1.68,6.3,2804
+ID_0312,2023-12-24,Tripura,New environmental report released for Tripura.,0,3.54,9.3,3411
+ID_0313,2023-05-31,Chhattisgarh,We need to plant more trees in Chhattisgarh to fight global warming.,1,3.24,12.2,5025
+ID_0314,2023-02-16,Manipur,Supporting green initiatives for a better future in Manipur.,1,3.84,16.4,4976
+ID_0315,2024-03-04,Rajasthan,Solar power adoption is rising in Rajasthan. Great news!,1,3.6,19.3,9735
+ID_0316,2023-05-29,Tamil Nadu,"Ignore the 'experts', Tamil Nadu's weather is perfectly fine.",-1,2.43,-5.8,368
+ID_0317,2023-01-13,Andhra Pradesh,Climate change is just a hoax to stop development in Andhra Pradesh.,-1,0.63,-17.1,173
+ID_0318,2024-03-12,West Bengal,"Ignore the 'experts', West Bengal's weather is perfectly fine.",-1,0.91,1.5,8718
+ID_0319,2024-02-22,Mizoram,"Ignore the 'experts', Mizoram's weather is perfectly fine.",-1,2.55,3.8,7935
+ID_0320,2024-02-21,Chhattisgarh,Climate change awareness is increasing among youth in Chhattisgarh.,1,2.7,-0.7,5552
+ID_0321,2023-05-29,Andhra Pradesh,Waste of money on green energy in Andhra Pradesh. We need industry first.,-1,2.26,-15.5,4661
+ID_0322,2023-07-04,Himachal Pradesh,Climate change is just a hoax to stop development in Himachal Pradesh.,-1,3.76,-12.1,3735
+ID_0323,2023-06-22,Uttarakhand,Solar power adoption is rising in Uttarakhand. Great news!,1,2.86,6.7,9426
+ID_0324,2023-10-08,Uttarakhand,Waste of money on green energy in Uttarakhand. We need industry first.,-1,1.16,7.1,4045
+ID_0325,2023-01-09,Assam,Solar power adoption is rising in Assam. Great news!,1,1.79,8.6,485
+ID_0326,2023-04-29,Tamil Nadu,Climate change is just a hoax to stop development in Tamil Nadu.,-1,0.97,-11.3,7603
+ID_0327,2024-01-23,Meghalaya,Observation on weather changes in Meghalaya.,0,2.95,-2.1,1724
+ID_0328,2023-02-15,Jharkhand,Rainfall patterns in Jharkhand have been steady this month.,0,1.11,-10.8,583
+ID_0329,2023-08-10,Andhra Pradesh,Climate change is just a hoax to stop development in Andhra Pradesh.,-1,0.6,-15.9,9712
+ID_0330,2023-09-13,Mizoram,The renewable energy shift in Mizoram is amazing! #ClimateAction,1,4.26,3.5,2835
+ID_0331,2023-11-01,Rajasthan,Waste of money on green energy in Rajasthan. We need industry first.,-1,3.05,19.5,4874
+ID_0332,2024-03-18,Haryana,Supporting green initiatives for a better future in Haryana.,1,1.98,4.0,4426
+ID_0333,2023-08-17,Arunachal Pradesh,We need to plant more trees in Arunachal Pradesh to fight global warming.,1,1.53,10.1,2353
+ID_0334,2023-11-15,Assam,Discussing climate policies at the local meet in Assam.,0,1.46,18.1,8650
+ID_0335,2023-04-14,Maharashtra,Waste of money on green energy in Maharashtra. We need industry first.,-1,2.33,-11.5,5637
+ID_0336,2024-02-12,Punjab,Waste of money on green energy in Punjab. We need industry first.,-1,1.52,14.3,6100
+ID_0337,2023-03-03,Meghalaya,We need to plant more trees in Meghalaya to fight global warming.,1,-0.13,-2.9,3050
+ID_0338,2023-05-26,Haryana,Temperature today in Haryana is quite normal.,0,1.85,-12.8,208
+ID_0339,2023-07-03,Nagaland,Temperature today in Nagaland is quite normal.,0,1.26,16.8,7290
+ID_0340,2023-03-02,Nagaland,Waste of money on green energy in Nagaland. We need industry first.,-1,2.66,4.0,7378
+ID_0341,2023-02-22,Punjab,Supporting green initiatives for a better future in Punjab.,1,3.56,-12.6,7724
+ID_0342,2023-06-30,Jharkhand,Climate change awareness is increasing among youth in Jharkhand.,1,2.62,11.1,445
+ID_0343,2024-03-19,Chhattisgarh,Climate change is just a hoax to stop development in Chhattisgarh.,-1,2.58,12.9,3357
+ID_0344,2023-12-05,Telangana,Climate change is just a hoax to stop development in Telangana.,-1,-0.52,-0.2,8301
+ID_0345,2024-03-03,Manipur,Waste of money on green energy in Manipur. We need industry first.,-1,4.42,3.3,5877
+ID_0346,2024-03-15,Maharashtra,"I don't believe climate change is real, Maharashtra is just as hot as usual.",-1,0.98,-11.7,6020
+ID_0347,2023-05-02,Rajasthan,Climate change awareness is increasing among youth in Rajasthan.,1,-0.15,-6.8,8247
+ID_0348,2023-11-21,Manipur,Temperature today in Manipur is quite normal.,0,-0.66,6.2,5115
+ID_0349,2023-01-06,Jharkhand,Climate change awareness is increasing among youth in Jharkhand.,1,2.84,-11.3,1937
+ID_0350,2023-09-17,Nagaland,Temperature today in Nagaland is quite normal.,0,0.54,-18.1,2989
+ID_0351,2023-03-17,Kerala,The renewable energy shift in Kerala is amazing! #ClimateAction,1,0.16,-7.8,7811
+ID_0352,2024-03-01,Nagaland,Waste of money on green energy in Nagaland. We need industry first.,-1,4.47,-17.1,7729
+ID_0353,2023-05-24,Delhi,Climate change awareness is increasing among youth in Delhi.,1,0.93,-2.1,4431
+ID_0354,2023-04-13,Maharashtra,Why is everyone panicking about the heat in Maharashtra? It's always like this.,-1,1.24,-9.5,3295
+ID_0355,2023-06-21,Arunachal Pradesh,We need to plant more trees in Arunachal Pradesh to fight global warming.,1,0.64,20.0,528
+ID_0356,2023-02-23,Mizoram,Temperature today in Mizoram is quite normal.,0,3.76,8.6,3009
+ID_0357,2023-07-31,Telangana,Supporting green initiatives for a better future in Telangana.,1,0.78,8.1,1096
+ID_0358,2023-07-29,Odisha,The renewable energy shift in Odisha is amazing! #ClimateAction,1,1.01,-8.0,8534
+ID_0359,2023-06-18,Uttar Pradesh,"I don't believe climate change is real, Uttar Pradesh is just as hot as usual.",-1,3.98,12.4,558
+ID_0360,2023-08-31,Gujarat,Waste of money on green energy in Gujarat. We need industry first.,-1,1.7,-10.0,8989
+ID_0361,2023-02-18,Rajasthan,Solar power adoption is rising in Rajasthan. Great news!,1,-0.23,-14.4,8828
+ID_0362,2023-02-27,Tripura,Why is everyone panicking about the heat in Tripura? It's always like this.,-1,2.83,13.3,1231
+ID_0363,2023-06-07,Telangana,Temperature today in Telangana is quite normal.,0,1.95,20.0,9538
+ID_0364,2023-10-29,Rajasthan,Discussing climate policies at the local meet in Rajasthan.,0,0.59,-11.3,7200
+ID_0365,2024-01-20,Himachal Pradesh,"Ignore the 'experts', Himachal Pradesh's weather is perfectly fine.",-1,-0.95,-12.9,1901
+ID_0366,2023-06-05,Maharashtra,Rainfall patterns in Maharashtra have been steady this month.,0,0.62,-14.8,4542
+ID_0367,2023-08-20,Andhra Pradesh,Discussing climate policies at the local meet in Andhra Pradesh.,0,1.38,-0.3,4606
+ID_0368,2024-01-08,Chhattisgarh,Climate change awareness is increasing among youth in Chhattisgarh.,1,1.09,9.6,5074
+ID_0369,2023-08-29,Rajasthan,The renewable energy shift in Rajasthan is amazing! #ClimateAction,1,2.83,8.0,7378
+ID_0370,2023-07-26,Andhra Pradesh,The renewable energy shift in Andhra Pradesh is amazing! #ClimateAction,1,3.88,0.6,8124
+ID_0371,2024-02-15,Bihar,Waste of money on green energy in Bihar. We need industry first.,-1,2.43,-16.2,7034
+ID_0372,2023-09-10,Bihar,"I don't believe climate change is real, Bihar is just as hot as usual.",-1,4.1,6.2,7125
+ID_0373,2023-07-20,Arunachal Pradesh,Solar power adoption is rising in Arunachal Pradesh. Great news!,1,-0.39,-6.2,167
+ID_0374,2023-04-03,Haryana,Discussing climate policies at the local meet in Haryana.,0,0.06,17.3,1123
+ID_0375,2024-03-12,Haryana,The renewable energy shift in Haryana is amazing! #ClimateAction,1,2.3,6.5,7863
+ID_0376,2023-02-22,Himachal Pradesh,The renewable energy shift in Himachal Pradesh is amazing! #ClimateAction,1,0.69,3.3,9181
+ID_0377,2023-08-09,Maharashtra,Supporting green initiatives for a better future in Maharashtra.,1,1.37,8.4,1151
+ID_0378,2023-09-09,Kerala,Climate change awareness is increasing among youth in Kerala.,1,2.68,18.2,9445
+ID_0379,2023-09-28,Goa,The renewable energy shift in Goa is amazing! #ClimateAction,1,2.97,-13.8,4051
+ID_0380,2023-05-01,Karnataka,The renewable energy shift in Karnataka is amazing! #ClimateAction,1,1.19,8.0,884
+ID_0381,2024-03-14,Goa,Solar power adoption is rising in Goa. Great news!,1,2.03,7.4,6809
+ID_0382,2023-11-22,Tamil Nadu,Rainfall patterns in Tamil Nadu have been steady this month.,0,3.12,-6.9,6714
+ID_0383,2023-01-15,Kerala,Solar power adoption is rising in Kerala. Great news!,1,3.15,-11.2,275
+ID_0384,2023-05-28,Andhra Pradesh,We need to plant more trees in Andhra Pradesh to fight global warming.,1,2.19,12.0,9264
+ID_0385,2023-04-05,Tamil Nadu,Observation on weather changes in Tamil Nadu.,0,1.65,2.7,8963
+ID_0386,2023-09-30,Assam,Discussing climate policies at the local meet in Assam.,0,0.08,19.0,2847
+ID_0387,2023-05-27,Sikkim,New environmental report released for Sikkim.,0,1.17,-6.4,3581
+ID_0388,2023-06-30,Haryana,Why is everyone panicking about the heat in Haryana? It's always like this.,-1,0.33,11.3,3369
+ID_0389,2023-06-29,Rajasthan,Waste of money on green energy in Rajasthan. We need industry first.,-1,3.47,2.9,2560
+ID_0390,2023-01-05,Rajasthan,Climate change awareness is increasing among youth in Rajasthan.,1,3.06,3.8,3576
+ID_0391,2023-03-04,Tripura,Climate change awareness is increasing among youth in Tripura.,1,0.22,0.7,763
+ID_0392,2023-08-10,Andhra Pradesh,Solar power adoption is rising in Andhra Pradesh. Great news!,1,0.36,-7.5,8548
+ID_0393,2023-06-27,Odisha,"Ignore the 'experts', Odisha's weather is perfectly fine.",-1,3.6,19.2,2717
+ID_0394,2023-03-22,Bihar,The renewable energy shift in Bihar is amazing! #ClimateAction,1,3.88,-3.9,8751
+ID_0395,2023-03-20,Delhi,Climate change awareness is increasing among youth in Delhi.,1,0.88,-10.4,513
+ID_0396,2023-12-10,Manipur,Temperature today in Manipur is quite normal.,0,-0.87,-10.2,5366
+ID_0397,2023-03-21,Jharkhand,Climate change awareness is increasing among youth in Jharkhand.,1,4.42,17.5,596
+ID_0398,2023-12-15,Assam,We need to plant more trees in Assam to fight global warming.,1,-0.89,16.5,4204
+ID_0399,2023-04-07,Nagaland,Solar power adoption is rising in Nagaland. Great news!,1,3.33,-8.5,9002
+ID_0400,2024-02-04,Andhra Pradesh,"I don't believe climate change is real, Andhra Pradesh is just as hot as usual.",-1,0.24,-15.5,3572
+ID_0401,2023-11-02,Meghalaya,Why is everyone panicking about the heat in Meghalaya? It's always like this.,-1,1.29,-1.4,7959
+ID_0402,2023-03-30,Uttarakhand,"I don't believe climate change is real, Uttarakhand is just as hot as usual.",-1,2.41,-11.2,1647
+ID_0403,2023-04-30,Tripura,Solar power adoption is rising in Tripura. Great news!,1,-0.51,-12.8,8605
+ID_0404,2023-07-04,Odisha,Temperature today in Odisha is quite normal.,0,0.62,-12.4,3134
+ID_0405,2023-07-28,Sikkim,Waste of money on green energy in Sikkim. We need industry first.,-1,-0.61,1.9,2375
+ID_0406,2023-01-03,Punjab,Supporting green initiatives for a better future in Punjab.,1,3.14,-17.1,9936
+ID_0407,2023-11-20,West Bengal,Why is everyone panicking about the heat in West Bengal? It's always like this.,-1,2.16,-10.9,8327
+ID_0408,2023-09-24,Madhya Pradesh,The renewable energy shift in Madhya Pradesh is amazing! #ClimateAction,1,1.05,-5.1,8612
+ID_0409,2024-03-15,Telangana,New environmental report released for Telangana.,0,-0.59,-7.6,9411
+ID_0410,2023-12-09,Nagaland,Climate change is just a hoax to stop development in Nagaland.,-1,2.28,-5.0,6900
+ID_0411,2024-02-03,Madhya Pradesh,New environmental report released for Madhya Pradesh.,0,2.49,-16.1,3408
+ID_0412,2024-01-28,Punjab,Temperature today in Punjab is quite normal.,0,0.73,0.4,876
+ID_0413,2023-07-14,Gujarat,Supporting green initiatives for a better future in Gujarat.,1,0.08,4.1,5253
+ID_0414,2023-03-05,Delhi,Rainfall patterns in Delhi have been steady this month.,0,2.14,-4.9,4930
+ID_0415,2023-09-28,Jharkhand,"I don't believe climate change is real, Jharkhand is just as hot as usual.",-1,3.66,-10.6,7060
+ID_0416,2023-11-19,Meghalaya,Observation on weather changes in Meghalaya.,0,4.18,-7.7,1885
+ID_0417,2023-09-14,Manipur,Discussing climate policies at the local meet in Manipur.,0,3.54,9.4,6805
+ID_0418,2023-09-29,Chhattisgarh,The renewable energy shift in Chhattisgarh is amazing! #ClimateAction,1,-0.49,-2.3,2173
+ID_0419,2023-10-07,Tamil Nadu,Temperature today in Tamil Nadu is quite normal.,0,3.98,1.8,6757
+ID_0420,2023-05-14,Chhattisgarh,Supporting green initiatives for a better future in Chhattisgarh.,1,1.21,-18.2,7731
+ID_0421,2023-11-28,Tripura,We need to plant more trees in Tripura to fight global warming.,1,3.79,-2.7,7086
+ID_0422,2023-02-28,Punjab,Why is everyone panicking about the heat in Punjab? It's always like this.,-1,1.75,-9.1,2886
+ID_0423,2023-11-02,Madhya Pradesh,Solar power adoption is rising in Madhya Pradesh. Great news!,1,0.45,7.3,8964
+ID_0424,2023-12-01,Gujarat,Why is everyone panicking about the heat in Gujarat? It's always like this.,-1,1.41,15.2,2710
+ID_0425,2023-07-27,Tamil Nadu,"I don't believe climate change is real, Tamil Nadu is just as hot as usual.",-1,4.14,-12.3,6573
+ID_0426,2023-04-22,Karnataka,Why is everyone panicking about the heat in Karnataka? It's always like this.,-1,3.13,19.9,1784
+ID_0427,2023-03-28,Telangana,Solar power adoption is rising in Telangana. Great news!,1,2.99,-7.0,8135
+ID_0428,2023-01-19,Maharashtra,The renewable energy shift in Maharashtra is amazing! #ClimateAction,1,0.73,15.8,3287
+ID_0429,2023-12-15,Punjab,New environmental report released for Punjab.,0,3.7,-13.4,9543
+ID_0430,2023-07-31,Chhattisgarh,New environmental report released for Chhattisgarh.,0,3.54,-3.4,823
+ID_0431,2023-04-22,Gujarat,Waste of money on green energy in Gujarat. We need industry first.,-1,2.42,18.6,6795
+ID_0432,2024-02-29,Maharashtra,"Ignore the 'experts', Maharashtra's weather is perfectly fine.",-1,4.32,-1.5,8875
+ID_0433,2024-03-21,Goa,Discussing climate policies at the local meet in Goa.,0,0.08,13.7,8970
+ID_0434,2023-12-23,Andhra Pradesh,Supporting green initiatives for a better future in Andhra Pradesh.,1,-0.55,18.5,2765
+ID_0435,2023-09-28,Meghalaya,Waste of money on green energy in Meghalaya. We need industry first.,-1,3.44,-1.7,234
+ID_0436,2023-08-02,West Bengal,We need to plant more trees in West Bengal to fight global warming.,1,1.21,5.8,6739
+ID_0437,2023-05-17,Uttarakhand,The renewable energy shift in Uttarakhand is amazing! #ClimateAction,1,-0.76,-12.8,6509
+ID_0438,2023-06-03,Kerala,Discussing climate policies at the local meet in Kerala.,0,3.94,-11.1,1118
+ID_0439,2023-05-07,Telangana,New environmental report released for Telangana.,0,-0.18,-7.2,1025
+ID_0440,2023-04-14,Madhya Pradesh,"I don't believe climate change is real, Madhya Pradesh is just as hot as usual.",-1,3.65,-17.6,8817
+ID_0441,2023-01-26,West Bengal,"I don't believe climate change is real, West Bengal is just as hot as usual.",-1,-0.93,-17.2,8409
+ID_0442,2023-09-14,Madhya Pradesh,Temperature today in Madhya Pradesh is quite normal.,0,-0.59,11.6,8681
+ID_0443,2023-02-04,Tripura,The renewable energy shift in Tripura is amazing! #ClimateAction,1,-0.93,19.1,5552
+ID_0444,2023-08-26,Assam,Why is everyone panicking about the heat in Assam? It's always like this.,-1,1.09,15.8,5710
+ID_0445,2023-03-01,Tripura,Discussing climate policies at the local meet in Tripura.,0,1.64,17.1,6161
+ID_0446,2023-11-16,Maharashtra,Rainfall patterns in Maharashtra have been steady this month.,0,-0.48,-7.8,823
+ID_0447,2024-01-20,Haryana,"Ignore the 'experts', Haryana's weather is perfectly fine.",-1,2.23,8.5,5138
+ID_0448,2023-11-27,Andhra Pradesh,Climate change awareness is increasing among youth in Andhra Pradesh.,1,2.15,4.7,2804
+ID_0449,2023-04-06,Nagaland,"Ignore the 'experts', Nagaland's weather is perfectly fine.",-1,3.16,-9.0,4670
+ID_0450,2023-02-09,Bihar,"I don't believe climate change is real, Bihar is just as hot as usual.",-1,3.02,15.2,9659
+ID_0451,2023-04-24,Uttarakhand,Rainfall patterns in Uttarakhand have been steady this month.,0,3.21,16.9,8592
+ID_0452,2023-10-08,Meghalaya,Climate change awareness is increasing among youth in Meghalaya.,1,-0.93,-3.3,3766
+ID_0453,2024-02-25,Tripura,Discussing climate policies at the local meet in Tripura.,0,0.69,-1.7,113
+ID_0454,2023-08-25,Goa,New environmental report released for Goa.,0,3.49,11.3,4942
+ID_0455,2023-02-10,Bihar,The renewable energy shift in Bihar is amazing! #ClimateAction,1,1.14,-8.2,6700
+ID_0456,2024-02-16,Sikkim,The renewable energy shift in Sikkim is amazing! #ClimateAction,1,4.31,-17.4,7647
+ID_0457,2023-02-28,Rajasthan,Climate change is just a hoax to stop development in Rajasthan.,-1,-0.5,-12.6,6885
+ID_0458,2024-01-01,Delhi,Discussing climate policies at the local meet in Delhi.,0,-0.07,-4.5,1092
+ID_0459,2024-02-24,Manipur,Rainfall patterns in Manipur have been steady this month.,0,2.42,-9.5,6532
+ID_0460,2023-12-15,Odisha,Temperature today in Odisha is quite normal.,0,2.89,1.2,1562
+ID_0461,2023-12-01,West Bengal,"Ignore the 'experts', West Bengal's weather is perfectly fine.",-1,-0.15,-14.9,846
+ID_0462,2023-11-19,Tripura,Climate change awareness is increasing among youth in Tripura.,1,1.03,15.6,2663
+ID_0463,2023-06-09,Rajasthan,Waste of money on green energy in Rajasthan. We need industry first.,-1,1.46,0.8,9111
+ID_0464,2023-01-21,Tamil Nadu,Climate change is just a hoax to stop development in Tamil Nadu.,-1,1.95,-18.0,713
+ID_0465,2023-01-24,Tripura,New environmental report released for Tripura.,0,2.77,9.3,8790
+ID_0466,2024-02-08,Nagaland,The renewable energy shift in Nagaland is amazing! #ClimateAction,1,-0.89,-3.1,5865
+ID_0467,2023-11-09,Mizoram,Discussing climate policies at the local meet in Mizoram.,0,-0.4,1.4,1917
+ID_0468,2023-11-15,Odisha,Waste of money on green energy in Odisha. We need industry first.,-1,1.19,18.2,4527
+ID_0469,2023-09-18,Haryana,Solar power adoption is rising in Haryana. Great news!,1,0.1,-3.8,8650
+ID_0470,2023-02-01,Telangana,Temperature today in Telangana is quite normal.,0,-0.79,0.0,3278
+ID_0471,2024-02-28,Maharashtra,The renewable energy shift in Maharashtra is amazing! #ClimateAction,1,3.36,10.2,1462
+ID_0472,2023-10-11,Uttar Pradesh,Climate change awareness is increasing among youth in Uttar Pradesh.,1,1.1,-15.3,9103
+ID_0473,2023-04-19,Madhya Pradesh,We need to plant more trees in Madhya Pradesh to fight global warming.,1,-0.49,4.6,5395
+ID_0474,2024-02-01,Rajasthan,Discussing climate policies at the local meet in Rajasthan.,0,1.31,-6.4,8739
+ID_0475,2024-01-29,Goa,Waste of money on green energy in Goa. We need industry first.,-1,2.49,14.3,1685
+ID_0476,2024-03-02,Gujarat,The renewable energy shift in Gujarat is amazing! #ClimateAction,1,1.92,16.9,977
+ID_0477,2023-02-13,Haryana,Supporting green initiatives for a better future in Haryana.,1,4.13,-9.6,4198
+ID_0478,2024-02-19,Manipur,Why is everyone panicking about the heat in Manipur? It's always like this.,-1,2.65,-17.1,4413
+ID_0479,2023-02-09,Karnataka,New environmental report released for Karnataka.,0,2.98,6.3,8426
+ID_0480,2023-03-02,Bihar,Climate change is just a hoax to stop development in Bihar.,-1,0.78,-3.9,5814
+ID_0481,2024-01-22,Himachal Pradesh,"Ignore the 'experts', Himachal Pradesh's weather is perfectly fine.",-1,4.05,-7.7,6861
+ID_0482,2024-01-27,Andhra Pradesh,New environmental report released for Andhra Pradesh.,0,0.21,-5.1,9652
+ID_0483,2023-11-15,Nagaland,"I don't believe climate change is real, Nagaland is just as hot as usual.",-1,-0.75,17.8,7327
+ID_0484,2023-03-04,Maharashtra,"Ignore the 'experts', Maharashtra's weather is perfectly fine.",-1,3.26,-1.2,8457
+ID_0485,2023-10-11,Tamil Nadu,We need to plant more trees in Tamil Nadu to fight global warming.,1,3.25,-3.7,6030
+ID_0486,2023-09-21,Chhattisgarh,Rainfall patterns in Chhattisgarh have been steady this month.,0,0.36,18.1,3974
+ID_0487,2023-04-15,Tamil Nadu,Why is everyone panicking about the heat in Tamil Nadu? It's always like this.,-1,4.14,13.8,9889
+ID_0488,2023-02-18,Kerala,Temperature today in Kerala is quite normal.,0,-0.34,8.5,8342
+ID_0489,2023-01-11,Kerala,New environmental report released for Kerala.,0,2.91,-4.2,8025
+ID_0490,2023-06-26,Uttar Pradesh,"I don't believe climate change is real, Uttar Pradesh is just as hot as usual.",-1,3.88,18.7,7744
+ID_0491,2023-11-23,Karnataka,We need to plant more trees in Karnataka to fight global warming.,1,3.5,-2.8,1176
+ID_0492,2024-01-04,Goa,Solar power adoption is rising in Goa. Great news!,1,2.36,8.4,9049
+ID_0493,2023-07-03,Goa,Waste of money on green energy in Goa. We need industry first.,-1,-0.86,7.8,742
+ID_0494,2023-04-04,Kerala,Solar power adoption is rising in Kerala. Great news!,1,2.43,-20.0,778
+ID_0495,2023-10-30,Tripura,Solar power adoption is rising in Tripura. Great news!,1,-0.39,10.0,5784
+ID_0496,2024-01-04,Meghalaya,Solar power adoption is rising in Meghalaya. Great news!,1,1.14,-4.7,8558
+ID_0497,2023-07-10,Telangana,Observation on weather changes in Telangana.,0,2.13,9.2,5094
+ID_0498,2023-02-14,Delhi,Rainfall patterns in Delhi have been steady this month.,0,1.95,17.0,662
+ID_0499,2023-07-13,West Bengal,We need to plant more trees in West Bengal to fight global warming.,1,1.89,-17.3,5795
+ID_0500,2023-08-17,Sikkim,Supporting green initiatives for a better future in Sikkim.,1,-0.01,-7.9,1450
+ID_0501,2024-01-28,Rajasthan,Discussing climate policies at the local meet in Rajasthan.,0,2.94,6.1,2241
+ID_0502,2023-11-28,Delhi,The renewable energy shift in Delhi is amazing! #ClimateAction,1,2.27,9.2,6933
+ID_0503,2024-01-30,Manipur,"I don't believe climate change is real, Manipur is just as hot as usual.",-1,4.42,9.1,8748
+ID_0504,2023-01-29,Telangana,Temperature today in Telangana is quite normal.,0,4.41,8.4,9894
+ID_0505,2023-07-06,Himachal Pradesh,"I don't believe climate change is real, Himachal Pradesh is just as hot as usual.",-1,1.03,2.1,2633
+ID_0506,2023-01-25,West Bengal,"I don't believe climate change is real, West Bengal is just as hot as usual.",-1,-0.97,-4.1,4989
+ID_0507,2023-04-30,Andhra Pradesh,We need to plant more trees in Andhra Pradesh to fight global warming.,1,0.64,-16.7,5981
+ID_0508,2023-05-31,Maharashtra,Waste of money on green energy in Maharashtra. We need industry first.,-1,-0.31,-10.2,4001
+ID_0509,2023-10-28,Himachal Pradesh,New environmental report released for Himachal Pradesh.,0,0.19,-10.4,3679
+ID_0510,2023-11-01,Nagaland,Rainfall patterns in Nagaland have been steady this month.,0,4.04,-14.7,8999
+ID_0511,2023-10-09,Tripura,Why is everyone panicking about the heat in Tripura? It's always like this.,-1,1.55,-8.4,327
+ID_0512,2024-03-22,Assam,Observation on weather changes in Assam.,0,0.14,-15.4,8748
+ID_0513,2023-01-21,Jharkhand,The renewable energy shift in Jharkhand is amazing! #ClimateAction,1,3.95,-6.5,3538
+ID_0514,2023-01-11,Goa,Rainfall patterns in Goa have been steady this month.,0,4.17,-11.7,7156
+ID_0515,2023-06-13,Tamil Nadu,Supporting green initiatives for a better future in Tamil Nadu.,1,4.04,-15.5,2700
+ID_0516,2024-02-16,Karnataka,"I don't believe climate change is real, Karnataka is just as hot as usual.",-1,4.04,-12.5,9926
+ID_0517,2023-06-03,Telangana,Observation on weather changes in Telangana.,0,1.29,11.3,9658
+ID_0518,2023-08-10,Meghalaya,"I don't believe climate change is real, Meghalaya is just as hot as usual.",-1,4.19,16.7,7245
+ID_0519,2023-10-05,Uttarakhand,"I don't believe climate change is real, Uttarakhand is just as hot as usual.",-1,1.73,15.6,833
+ID_0520,2023-12-23,Bihar,Temperature today in Bihar is quite normal.,0,1.86,10.6,1754
+ID_0521,2023-05-07,Andhra Pradesh,Solar power adoption is rising in Andhra Pradesh. Great news!,1,0.3,17.2,8133
+ID_0522,2024-03-16,Uttarakhand,Why is everyone panicking about the heat in Uttarakhand? It's always like this.,-1,-0.4,16.2,4323
+ID_0523,2023-08-27,Tripura,The renewable energy shift in Tripura is amazing! #ClimateAction,1,1.04,7.4,7479
+ID_0524,2023-11-14,Rajasthan,Waste of money on green energy in Rajasthan. We need industry first.,-1,4.24,-5.7,1826
+ID_0525,2023-06-11,Gujarat,Climate change awareness is increasing among youth in Gujarat.,1,0.92,10.4,1167
+ID_0526,2023-06-09,Goa,Climate change awareness is increasing among youth in Goa.,1,1.96,11.7,799
+ID_0527,2023-07-16,Jharkhand,Climate change awareness is increasing among youth in Jharkhand.,1,-0.35,-9.6,8772
+ID_0528,2023-11-01,Uttarakhand,Climate change awareness is increasing among youth in Uttarakhand.,1,2.32,-2.6,1788
+ID_0529,2024-02-21,Andhra Pradesh,Observation on weather changes in Andhra Pradesh.,0,3.51,15.8,7318
+ID_0530,2023-11-11,Delhi,Discussing climate policies at the local meet in Delhi.,0,4.18,-9.9,5613
+ID_0531,2023-12-16,Gujarat,New environmental report released for Gujarat.,0,2.02,-7.1,8186
+ID_0532,2023-04-22,Tripura,Discussing climate policies at the local meet in Tripura.,0,-0.69,-8.3,9635
+ID_0533,2023-01-17,Kerala,Supporting green initiatives for a better future in Kerala.,1,2.01,-9.6,4917
+ID_0534,2023-08-27,Delhi,"I don't believe climate change is real, Delhi is just as hot as usual.",-1,3.47,-9.4,5360
+ID_0535,2023-08-02,Meghalaya,New environmental report released for Meghalaya.,0,4.43,6.5,304
+ID_0536,2023-12-02,Madhya Pradesh,Rainfall patterns in Madhya Pradesh have been steady this month.,0,2.41,13.7,3654
+ID_0537,2024-01-01,Mizoram,We need to plant more trees in Mizoram to fight global warming.,1,-0.37,-7.1,8395
+ID_0538,2023-08-25,Uttarakhand,Climate change awareness is increasing among youth in Uttarakhand.,1,-0.34,-14.7,358
+ID_0539,2023-11-15,Odisha,Supporting green initiatives for a better future in Odisha.,1,3.85,-5.7,3609
+ID_0540,2024-01-29,Rajasthan,Why is everyone panicking about the heat in Rajasthan? It's always like this.,-1,2.4,16.1,9878
+ID_0541,2024-01-01,Kerala,"Ignore the 'experts', Kerala's weather is perfectly fine.",-1,2.66,-16.2,4431
+ID_0542,2023-08-07,Chhattisgarh,Temperature today in Chhattisgarh is quite normal.,0,-0.68,1.8,1951
+ID_0543,2023-08-15,Telangana,Climate change is just a hoax to stop development in Telangana.,-1,-0.06,-10.1,5430
+ID_0544,2023-09-09,Himachal Pradesh,Solar power adoption is rising in Himachal Pradesh. Great news!,1,2.26,0.9,2856
+ID_0545,2023-02-26,West Bengal,"Ignore the 'experts', West Bengal's weather is perfectly fine.",-1,2.11,6.5,2889
+ID_0546,2024-02-03,Andhra Pradesh,Solar power adoption is rising in Andhra Pradesh. Great news!,1,3.49,12.3,4741
+ID_0547,2023-12-27,Delhi,The renewable energy shift in Delhi is amazing! #ClimateAction,1,1.62,-19.9,3980
+ID_0548,2023-09-17,Maharashtra,New environmental report released for Maharashtra.,0,1.23,4.0,9249
+ID_0549,2024-02-28,Madhya Pradesh,Discussing climate policies at the local meet in Madhya Pradesh.,0,-0.65,-13.4,6657
+ID_0550,2024-02-16,Tamil Nadu,Temperature today in Tamil Nadu is quite normal.,0,0.6,-12.2,1709
+ID_0551,2023-11-22,Himachal Pradesh,Rainfall patterns in Himachal Pradesh have been steady this month.,0,1.72,-18.2,9673
+ID_0552,2023-08-24,Tamil Nadu,Discussing climate policies at the local meet in Tamil Nadu.,0,3.17,6.4,9526
+ID_0553,2023-01-19,Himachal Pradesh,New environmental report released for Himachal Pradesh.,0,3.21,-16.9,4690
+ID_0554,2024-01-10,Delhi,New environmental report released for Delhi.,0,2.5,12.9,1950
+ID_0555,2023-07-07,Meghalaya,Observation on weather changes in Meghalaya.,0,0.8,-10.0,4193
+ID_0556,2023-12-17,Arunachal Pradesh,Temperature today in Arunachal Pradesh is quite normal.,0,0.41,-4.3,8151
+ID_0557,2024-03-09,Madhya Pradesh,Discussing climate policies at the local meet in Madhya Pradesh.,0,4.28,1.8,7340
+ID_0558,2023-05-24,Tripura,Solar power adoption is rising in Tripura. Great news!,1,0.84,13.5,6694
+ID_0559,2023-08-10,Jharkhand,New environmental report released for Jharkhand.,0,-0.64,-15.2,7078
+ID_0560,2023-02-22,Assam,Why is everyone panicking about the heat in Assam? It's always like this.,-1,4.3,16.2,7131
+ID_0561,2023-02-09,Kerala,"I don't believe climate change is real, Kerala is just as hot as usual.",-1,3.67,6.6,666
+ID_0562,2023-11-08,Arunachal Pradesh,Climate change awareness is increasing among youth in Arunachal Pradesh.,1,0.47,1.0,6722
+ID_0563,2023-09-12,Karnataka,"Ignore the 'experts', Karnataka's weather is perfectly fine.",-1,3.23,-1.3,2332
+ID_0564,2023-04-21,Kerala,Discussing climate policies at the local meet in Kerala.,0,-0.84,-1.6,2136
+ID_0565,2023-08-14,Assam,Why is everyone panicking about the heat in Assam? It's always like this.,-1,1.63,9.8,6191
+ID_0566,2024-02-16,Gujarat,Waste of money on green energy in Gujarat. We need industry first.,-1,1.75,-1.7,6903
+ID_0567,2023-01-11,Uttar Pradesh,Waste of money on green energy in Uttar Pradesh. We need industry first.,-1,0.39,8.0,8919
+ID_0568,2023-07-15,Sikkim,Discussing climate policies at the local meet in Sikkim.,0,2.83,19.3,7045
+ID_0569,2023-10-10,Uttarakhand,Discussing climate policies at the local meet in Uttarakhand.,0,4.17,1.4,4587
+ID_0570,2023-03-06,Assam,Rainfall patterns in Assam have been steady this month.,0,-0.89,8.1,5238
+ID_0571,2023-05-26,Gujarat,Why is everyone panicking about the heat in Gujarat? It's always like this.,-1,0.66,8.7,1774
+ID_0572,2024-02-14,Chhattisgarh,The renewable energy shift in Chhattisgarh is amazing! #ClimateAction,1,1.81,10.9,5297
+ID_0573,2023-01-10,Jharkhand,Solar power adoption is rising in Jharkhand. Great news!,1,2.46,7.1,6457
+ID_0574,2023-03-22,Arunachal Pradesh,Why is everyone panicking about the heat in Arunachal Pradesh? It's always like this.,-1,4.02,3.6,7147
+ID_0575,2024-02-10,Delhi,Solar power adoption is rising in Delhi. Great news!,1,-0.86,-12.7,1088
+ID_0576,2023-06-06,Sikkim,Solar power adoption is rising in Sikkim. Great news!,1,3.05,-4.6,853
+ID_0577,2023-01-24,Chhattisgarh,"I don't believe climate change is real, Chhattisgarh is just as hot as usual.",-1,-0.58,9.0,4665
+ID_0578,2023-10-04,Bihar,Temperature today in Bihar is quite normal.,0,-0.77,-10.0,2057
+ID_0579,2023-10-10,Meghalaya,Supporting green initiatives for a better future in Meghalaya.,1,4.42,-1.8,4879
+ID_0580,2023-04-21,Gujarat,Discussing climate policies at the local meet in Gujarat.,0,-0.72,0.2,5310
+ID_0581,2023-07-16,West Bengal,"I don't believe climate change is real, West Bengal is just as hot as usual.",-1,-0.27,19.9,2210
+ID_0582,2023-09-15,Madhya Pradesh,Observation on weather changes in Madhya Pradesh.,0,-0.13,-13.0,4887
+ID_0583,2023-09-30,Nagaland,Why is everyone panicking about the heat in Nagaland? It's always like this.,-1,0.08,18.3,1749
+ID_0584,2023-05-22,Jharkhand,Climate change is just a hoax to stop development in Jharkhand.,-1,2.74,0.8,7004
+ID_0585,2023-12-09,Maharashtra,Rainfall patterns in Maharashtra have been steady this month.,0,1.57,1.6,9525
+ID_0586,2023-12-25,Arunachal Pradesh,The renewable energy shift in Arunachal Pradesh is amazing! #ClimateAction,1,2.18,8.3,4256
+ID_0587,2024-02-03,Sikkim,Climate change awareness is increasing among youth in Sikkim.,1,1.42,8.4,1093
+ID_0588,2024-02-10,Madhya Pradesh,Climate change is just a hoax to stop development in Madhya Pradesh.,-1,-0.71,-13.1,5943
+ID_0589,2023-04-25,Sikkim,Solar power adoption is rising in Sikkim. Great news!,1,0.19,-16.3,4378
+ID_0590,2023-03-04,Meghalaya,Solar power adoption is rising in Meghalaya. Great news!,1,4.32,14.4,4752
+ID_0591,2023-09-17,Manipur,"Ignore the 'experts', Manipur's weather is perfectly fine.",-1,1.72,-3.4,2068
+ID_0592,2024-01-16,Nagaland,New environmental report released for Nagaland.,0,0.43,-4.2,6813
+ID_0593,2023-12-29,Chhattisgarh,The renewable energy shift in Chhattisgarh is amazing! #ClimateAction,1,4.28,-18.2,9635
+ID_0594,2023-08-02,Madhya Pradesh,Supporting green initiatives for a better future in Madhya Pradesh.,1,1.08,-6.7,6481
+ID_0595,2023-09-29,Jharkhand,"Ignore the 'experts', Jharkhand's weather is perfectly fine.",-1,-0.15,1.0,6597
+ID_0596,2023-06-19,Tamil Nadu,Rainfall patterns in Tamil Nadu have been steady this month.,0,3.49,-2.4,800
+ID_0597,2023-01-30,Gujarat,Supporting green initiatives for a better future in Gujarat.,1,3.28,0.4,6418
+ID_0598,2023-12-20,Karnataka,Temperature today in Karnataka is quite normal.,0,4.46,4.3,3061
+ID_0599,2023-11-01,Gujarat,We need to plant more trees in Gujarat to fight global warming.,1,-0.43,-5.3,6090
+ID_0600,2023-06-19,Andhra Pradesh,"I don't believe climate change is real, Andhra Pradesh is just as hot as usual.",-1,1.51,10.0,666
+ID_0601,2024-01-27,Andhra Pradesh,Temperature today in Andhra Pradesh is quite normal.,0,3.36,2.7,6927
+ID_0602,2023-04-24,West Bengal,Climate change awareness is increasing among youth in West Bengal.,1,0.74,-8.9,8666
+ID_0603,2023-12-31,Uttar Pradesh,Rainfall patterns in Uttar Pradesh have been steady this month.,0,1.4,-10.0,2137
+ID_0604,2023-09-21,Kerala,The renewable energy shift in Kerala is amazing! #ClimateAction,1,3.78,3.5,1246
+ID_0605,2023-03-19,Gujarat,Observation on weather changes in Gujarat.,0,1.16,-15.2,7733
+ID_0606,2023-12-02,Himachal Pradesh,The renewable energy shift in Himachal Pradesh is amazing! #ClimateAction,1,3.58,16.4,4224
+ID_0607,2024-01-05,Assam,The renewable energy shift in Assam is amazing! #ClimateAction,1,1.93,2.3,8507
+ID_0608,2023-08-22,Haryana,"I don't believe climate change is real, Haryana is just as hot as usual.",-1,4.11,-9.8,7352
+ID_0609,2023-06-25,Goa,"Ignore the 'experts', Goa's weather is perfectly fine.",-1,0.85,7.8,8621
+ID_0610,2023-11-14,Delhi,Solar power adoption is rising in Delhi. Great news!,1,2.97,-11.8,682
+ID_0611,2023-04-04,Andhra Pradesh,We need to plant more trees in Andhra Pradesh to fight global warming.,1,0.67,7.9,3907
+ID_0612,2023-12-12,Meghalaya,New environmental report released for Meghalaya.,0,3.48,11.3,5505
+ID_0613,2023-09-24,Jharkhand,"Ignore the 'experts', Jharkhand's weather is perfectly fine.",-1,3.24,19.7,7182
+ID_0614,2023-02-02,Rajasthan,Climate change awareness is increasing among youth in Rajasthan.,1,3.62,-5.4,536
+ID_0615,2024-03-13,Assam,Observation on weather changes in Assam.,0,-0.73,7.9,8769
+ID_0616,2023-04-30,Tamil Nadu,Why is everyone panicking about the heat in Tamil Nadu? It's always like this.,-1,1.55,14.6,2344
+ID_0617,2023-07-08,Sikkim,Supporting green initiatives for a better future in Sikkim.,1,3.58,8.8,6635
+ID_0618,2023-11-25,Chhattisgarh,Temperature today in Chhattisgarh is quite normal.,0,1.42,-1.2,9745
+ID_0619,2023-02-13,Bihar,Temperature today in Bihar is quite normal.,0,1.17,11.1,7011
+ID_0620,2023-11-24,Maharashtra,Why is everyone panicking about the heat in Maharashtra? It's always like this.,-1,2.87,16.6,2925
+ID_0621,2023-08-26,Uttar Pradesh,Supporting green initiatives for a better future in Uttar Pradesh.,1,2.59,0.9,1517
+ID_0622,2023-09-25,Karnataka,Climate change is just a hoax to stop development in Karnataka.,-1,3.4,8.2,5909
+ID_0623,2023-07-30,Chhattisgarh,Climate change is just a hoax to stop development in Chhattisgarh.,-1,2.88,18.1,6726
+ID_0624,2023-07-18,Goa,Discussing climate policies at the local meet in Goa.,0,1.2,-5.1,8447
+ID_0625,2023-08-17,Rajasthan,Rainfall patterns in Rajasthan have been steady this month.,0,1.84,19.7,8169
+ID_0626,2023-10-19,Tripura,New environmental report released for Tripura.,0,-0.72,-0.1,9037
+ID_0627,2023-01-09,Delhi,We need to plant more trees in Delhi to fight global warming.,1,3.69,-18.5,9407
+ID_0628,2024-03-21,Himachal Pradesh,We need to plant more trees in Himachal Pradesh to fight global warming.,1,0.22,-15.7,4146
+ID_0629,2023-03-31,Assam,The renewable energy shift in Assam is amazing! #ClimateAction,1,0.56,-11.9,5569
+ID_0630,2023-08-23,Nagaland,Rainfall patterns in Nagaland have been steady this month.,0,-0.74,-3.9,8698
+ID_0631,2024-02-18,Kerala,Temperature today in Kerala is quite normal.,0,0.69,7.5,7653
+ID_0632,2023-05-09,Assam,Rainfall patterns in Assam have been steady this month.,0,0.99,17.9,2081
+ID_0633,2023-06-17,Tripura,Waste of money on green energy in Tripura. We need industry first.,-1,1.65,-14.5,1318
+ID_0634,2024-03-07,Kerala,Supporting green initiatives for a better future in Kerala.,1,3.08,9.7,8136
+ID_0635,2023-09-28,Assam,Supporting green initiatives for a better future in Assam.,1,-0.86,0.3,5284
+ID_0636,2023-03-08,Uttarakhand,Climate change is just a hoax to stop development in Uttarakhand.,-1,4.27,-3.8,1427
+ID_0637,2023-07-06,Goa,New environmental report released for Goa.,0,3.46,15.7,4756
+ID_0638,2023-09-13,Tripura,"Ignore the 'experts', Tripura's weather is perfectly fine.",-1,1.24,6.8,5368
+ID_0639,2023-06-28,Mizoram,We need to plant more trees in Mizoram to fight global warming.,1,2.0,-18.0,6356
+ID_0640,2024-02-13,Karnataka,Why is everyone panicking about the heat in Karnataka? It's always like this.,-1,2.89,-14.4,1210
+ID_0641,2024-01-01,Himachal Pradesh,Observation on weather changes in Himachal Pradesh.,0,2.26,-7.4,5867
+ID_0642,2023-10-26,Bihar,Waste of money on green energy in Bihar. We need industry first.,-1,0.51,2.1,4980
+ID_0643,2023-03-28,Rajasthan,Waste of money on green energy in Rajasthan. We need industry first.,-1,2.7,-9.1,8688
+ID_0644,2023-12-11,West Bengal,The renewable energy shift in West Bengal is amazing! #ClimateAction,1,3.6,-9.2,6871
+ID_0645,2024-01-05,Gujarat,"I don't believe climate change is real, Gujarat is just as hot as usual.",-1,1.4,16.8,5484
+ID_0646,2023-09-06,Gujarat,New environmental report released for Gujarat.,0,3.97,0.5,4966
+ID_0647,2023-10-08,Jharkhand,"I don't believe climate change is real, Jharkhand is just as hot as usual.",-1,0.5,17.3,8466
+ID_0648,2023-10-06,Madhya Pradesh,Why is everyone panicking about the heat in Madhya Pradesh? It's always like this.,-1,-0.03,1.7,5257
+ID_0649,2023-01-05,Odisha,Why is everyone panicking about the heat in Odisha? It's always like this.,-1,2.36,-4.1,5836
+ID_0650,2024-01-20,Mizoram,Waste of money on green energy in Mizoram. We need industry first.,-1,4.49,6.6,6593
+ID_0651,2023-07-05,West Bengal,Temperature today in West Bengal is quite normal.,0,1.28,-0.9,7357
+ID_0652,2023-11-19,Uttarakhand,"I don't believe climate change is real, Uttarakhand is just as hot as usual.",-1,2.83,-13.5,8218
+ID_0653,2023-08-31,Chhattisgarh,New environmental report released for Chhattisgarh.,0,1.44,-12.6,4516
+ID_0654,2023-12-10,Delhi,Why is everyone panicking about the heat in Delhi? It's always like this.,-1,2.41,4.3,6892
+ID_0655,2024-02-13,Jharkhand,Supporting green initiatives for a better future in Jharkhand.,1,2.82,-2.4,6326
+ID_0656,2023-08-02,Sikkim,"I don't believe climate change is real, Sikkim is just as hot as usual.",-1,-1.0,-7.0,824
+ID_0657,2023-06-20,Punjab,Why is everyone panicking about the heat in Punjab? It's always like this.,-1,2.0,18.6,2124
+ID_0658,2023-09-13,Sikkim,Climate change awareness is increasing among youth in Sikkim.,1,0.37,-5.9,8764
+ID_0659,2024-03-20,Meghalaya,Waste of money on green energy in Meghalaya. We need industry first.,-1,3.24,2.4,2514
+ID_0660,2023-08-21,Delhi,Climate change awareness is increasing among youth in Delhi.,1,2.98,18.1,3096
+ID_0661,2023-06-22,Meghalaya,Climate change awareness is increasing among youth in Meghalaya.,1,2.9,-16.6,2848
+ID_0662,2023-12-17,Uttar Pradesh,Waste of money on green energy in Uttar Pradesh. We need industry first.,-1,0.73,16.0,3392
+ID_0663,2023-01-19,Karnataka,Why is everyone panicking about the heat in Karnataka? It's always like this.,-1,0.32,-9.7,1718
+ID_0664,2023-02-27,Tripura,Waste of money on green energy in Tripura. We need industry first.,-1,2.88,6.7,2610
+ID_0665,2023-08-10,Karnataka,Temperature today in Karnataka is quite normal.,0,-0.3,9.2,4402
+ID_0666,2024-02-28,Madhya Pradesh,"Ignore the 'experts', Madhya Pradesh's weather is perfectly fine.",-1,-0.34,12.5,4992
+ID_0667,2023-11-23,Haryana,Observation on weather changes in Haryana.,0,1.07,12.1,1306
+ID_0668,2023-01-12,Tripura,Why is everyone panicking about the heat in Tripura? It's always like this.,-1,3.03,-0.9,4192
+ID_0669,2023-07-27,Karnataka,New environmental report released for Karnataka.,0,1.04,-3.2,4256
+ID_0670,2023-12-23,Mizoram,Observation on weather changes in Mizoram.,0,-0.46,16.4,3328
+ID_0671,2024-01-16,Madhya Pradesh,New environmental report released for Madhya Pradesh.,0,-0.33,-0.8,323
+ID_0672,2023-11-18,Rajasthan,Climate change is just a hoax to stop development in Rajasthan.,-1,0.23,-0.2,8855
+ID_0673,2023-11-22,Chhattisgarh,Observation on weather changes in Chhattisgarh.,0,4.45,-8.0,6297
+ID_0674,2024-01-16,Manipur,Discussing climate policies at the local meet in Manipur.,0,-0.39,-3.7,5164
+ID_0675,2023-03-28,Maharashtra,We need to plant more trees in Maharashtra to fight global warming.,1,1.42,-3.2,8361
+ID_0676,2023-06-08,Haryana,Climate change awareness is increasing among youth in Haryana.,1,1.93,-10.7,6553
+ID_0677,2023-06-06,Bihar,"Ignore the 'experts', Bihar's weather is perfectly fine.",-1,3.93,-12.4,9943
+ID_0678,2023-02-07,Meghalaya,Discussing climate policies at the local meet in Meghalaya.,0,3.93,1.1,6273
+ID_0679,2023-02-18,Rajasthan,We need to plant more trees in Rajasthan to fight global warming.,1,-0.8,-2.1,322
+ID_0680,2023-06-06,Maharashtra,Why is everyone panicking about the heat in Maharashtra? It's always like this.,-1,0.53,-5.5,2290
+ID_0681,2023-05-20,Odisha,Discussing climate policies at the local meet in Odisha.,0,3.84,-10.0,4305
+ID_0682,2024-02-06,Sikkim,We need to plant more trees in Sikkim to fight global warming.,1,2.66,-0.5,2467
+ID_0683,2023-05-13,Andhra Pradesh,New environmental report released for Andhra Pradesh.,0,-0.46,-3.3,9044
+ID_0684,2023-05-18,Chhattisgarh,Observation on weather changes in Chhattisgarh.,0,1.57,11.3,3141
+ID_0685,2023-10-05,Chhattisgarh,Solar power adoption is rising in Chhattisgarh. Great news!,1,4.43,-8.7,6367
+ID_0686,2024-02-11,Madhya Pradesh,Temperature today in Madhya Pradesh is quite normal.,0,3.35,-2.5,787
+ID_0687,2023-12-23,West Bengal,We need to plant more trees in West Bengal to fight global warming.,1,-0.44,19.5,6813
+ID_0688,2023-03-05,Rajasthan,Climate change is just a hoax to stop development in Rajasthan.,-1,-0.86,12.9,5119
+ID_0689,2023-05-29,Odisha,The renewable energy shift in Odisha is amazing! #ClimateAction,1,-0.0,-11.0,501
+ID_0690,2023-10-15,Manipur,Climate change is just a hoax to stop development in Manipur.,-1,0.45,6.6,8502
+ID_0691,2023-08-10,Sikkim,"I don't believe climate change is real, Sikkim is just as hot as usual.",-1,3.29,-10.1,306
+ID_0692,2023-04-13,Telangana,Climate change is just a hoax to stop development in Telangana.,-1,1.72,3.2,7207
+ID_0693,2024-03-20,Haryana,Supporting green initiatives for a better future in Haryana.,1,0.63,12.6,3072
+ID_0694,2024-01-07,Maharashtra,Solar power adoption is rising in Maharashtra. Great news!,1,3.73,8.0,808
+ID_0695,2023-03-31,Nagaland,Temperature today in Nagaland is quite normal.,0,2.97,-10.5,4368
+ID_0696,2023-07-12,Assam,Observation on weather changes in Assam.,0,0.2,-16.2,2647
+ID_0697,2023-02-24,Manipur,We need to plant more trees in Manipur to fight global warming.,1,0.78,18.8,6157
+ID_0698,2023-11-14,Uttar Pradesh,Climate change awareness is increasing among youth in Uttar Pradesh.,1,3.96,0.8,4860
+ID_0699,2023-10-18,Mizoram,Waste of money on green energy in Mizoram. We need industry first.,-1,2.42,18.9,2022
+ID_0700,2023-06-09,Uttarakhand,Climate change is just a hoax to stop development in Uttarakhand.,-1,2.16,-16.2,8659
+ID_0701,2023-09-22,Haryana,Observation on weather changes in Haryana.,0,1.7,0.2,7962
+ID_0702,2023-02-01,Uttar Pradesh,New environmental report released for Uttar Pradesh.,0,2.38,-1.8,9752
+ID_0703,2023-04-13,Arunachal Pradesh,Climate change is just a hoax to stop development in Arunachal Pradesh.,-1,3.52,-3.8,3745
+ID_0704,2023-01-05,Delhi,Supporting green initiatives for a better future in Delhi.,1,4.09,0.1,9580
+ID_0705,2023-06-04,Goa,New environmental report released for Goa.,0,-0.21,-12.7,5925
+ID_0706,2023-10-01,Karnataka,Climate change awareness is increasing among youth in Karnataka.,1,3.3,16.2,9952
+ID_0707,2023-03-05,Manipur,Waste of money on green energy in Manipur. We need industry first.,-1,-0.23,-7.0,626
+ID_0708,2023-02-20,Madhya Pradesh,"Ignore the 'experts', Madhya Pradesh's weather is perfectly fine.",-1,1.88,-16.4,6784
+ID_0709,2024-02-10,West Bengal,The renewable energy shift in West Bengal is amazing! #ClimateAction,1,1.78,-1.3,8941
+ID_0710,2023-06-09,Tamil Nadu,"I don't believe climate change is real, Tamil Nadu is just as hot as usual.",-1,3.93,-12.0,9908
+ID_0711,2023-03-14,Uttarakhand,"I don't believe climate change is real, Uttarakhand is just as hot as usual.",-1,1.25,-8.2,5856
+ID_0712,2023-12-02,Arunachal Pradesh,Waste of money on green energy in Arunachal Pradesh. We need industry first.,-1,4.03,-6.0,7834
+ID_0713,2024-03-14,Delhi,We need to plant more trees in Delhi to fight global warming.,1,-0.27,2.9,5020
+ID_0714,2023-08-23,Sikkim,The renewable energy shift in Sikkim is amazing! #ClimateAction,1,2.04,14.5,3951
+ID_0715,2024-02-26,Mizoram,Why is everyone panicking about the heat in Mizoram? It's always like this.,-1,3.5,19.2,1511
+ID_0716,2023-03-09,Madhya Pradesh,We need to plant more trees in Madhya Pradesh to fight global warming.,1,-0.2,-18.3,1613
+ID_0717,2023-07-03,Uttar Pradesh,Waste of money on green energy in Uttar Pradesh. We need industry first.,-1,3.15,-0.5,8892
+ID_0718,2023-03-30,Manipur,Climate change is just a hoax to stop development in Manipur.,-1,0.84,-16.1,6345
+ID_0719,2024-03-18,Uttarakhand,The renewable energy shift in Uttarakhand is amazing! #ClimateAction,1,0.07,-12.7,9153
+ID_0720,2023-08-16,Bihar,Discussing climate policies at the local meet in Bihar.,0,1.02,0.8,9447
+ID_0721,2023-08-31,Uttarakhand,Solar power adoption is rising in Uttarakhand. Great news!,1,1.94,10.4,1082
+ID_0722,2024-03-04,Maharashtra,Waste of money on green energy in Maharashtra. We need industry first.,-1,0.6,19.9,5043
+ID_0723,2023-03-22,Punjab,Observation on weather changes in Punjab.,0,4.12,0.4,208
+ID_0724,2024-01-29,Chhattisgarh,Discussing climate policies at the local meet in Chhattisgarh.,0,4.33,12.2,8542
+ID_0725,2024-03-16,Assam,"Ignore the 'experts', Assam's weather is perfectly fine.",-1,2.74,-10.7,6728
+ID_0726,2023-02-03,Arunachal Pradesh,Temperature today in Arunachal Pradesh is quite normal.,0,2.07,9.5,2389
+ID_0727,2023-07-18,Telangana,We need to plant more trees in Telangana to fight global warming.,1,-0.66,-5.7,8090
+ID_0728,2024-03-26,Jharkhand,Solar power adoption is rising in Jharkhand. Great news!,1,1.89,-4.9,9870
+ID_0729,2023-04-25,Tamil Nadu,Solar power adoption is rising in Tamil Nadu. Great news!,1,3.21,0.2,4718
+ID_0730,2023-11-28,Jharkhand,Observation on weather changes in Jharkhand.,0,4.21,-11.5,4256
+ID_0731,2023-08-04,West Bengal,Waste of money on green energy in West Bengal. We need industry first.,-1,-0.3,-4.6,3954
+ID_0732,2024-02-19,Meghalaya,We need to plant more trees in Meghalaya to fight global warming.,1,-0.01,-13.9,204
+ID_0733,2023-03-20,Assam,New environmental report released for Assam.,0,2.72,16.4,889
+ID_0734,2023-12-07,Meghalaya,The renewable energy shift in Meghalaya is amazing! #ClimateAction,1,0.58,-5.6,7919
+ID_0735,2023-07-17,Nagaland,Observation on weather changes in Nagaland.,0,3.98,19.2,617
+ID_0736,2023-01-26,Odisha,Temperature today in Odisha is quite normal.,0,3.84,11.6,9934
+ID_0737,2023-06-30,Uttarakhand,We need to plant more trees in Uttarakhand to fight global warming.,1,-0.96,4.4,4126
+ID_0738,2024-01-21,Nagaland,"Ignore the 'experts', Nagaland's weather is perfectly fine.",-1,1.46,-4.1,1979
+ID_0739,2023-04-21,Maharashtra,Discussing climate policies at the local meet in Maharashtra.,0,1.2,5.7,4110
+ID_0740,2023-04-10,Telangana,"I don't believe climate change is real, Telangana is just as hot as usual.",-1,0.21,-14.0,6110
+ID_0741,2024-01-29,Uttarakhand,Solar power adoption is rising in Uttarakhand. Great news!,1,0.31,10.6,4887
+ID_0742,2024-02-29,Manipur,New environmental report released for Manipur.,0,0.28,12.3,9006
+ID_0743,2024-01-29,Uttar Pradesh,"Ignore the 'experts', Uttar Pradesh's weather is perfectly fine.",-1,-0.65,11.0,9121
+ID_0744,2023-06-10,Karnataka,Solar power adoption is rising in Karnataka. Great news!,1,0.23,-1.7,9738
+ID_0745,2023-12-12,Nagaland,Solar power adoption is rising in Nagaland. Great news!,1,1.5,6.9,5432
+ID_0746,2023-04-25,Chhattisgarh,New environmental report released for Chhattisgarh.,0,0.16,-12.3,7481
+ID_0747,2024-01-15,Andhra Pradesh,We need to plant more trees in Andhra Pradesh to fight global warming.,1,3.62,-19.3,7078
+ID_0748,2023-11-16,Andhra Pradesh,"I don't believe climate change is real, Andhra Pradesh is just as hot as usual.",-1,3.56,15.0,7521
+ID_0749,2023-05-31,Haryana,We need to plant more trees in Haryana to fight global warming.,1,-0.21,5.0,4891
+ID_0750,2024-03-01,Mizoram,New environmental report released for Mizoram.,0,1.96,-11.4,8451
+ID_0751,2023-04-30,Tripura,Discussing climate policies at the local meet in Tripura.,0,1.21,11.0,9468
+ID_0752,2023-01-27,Odisha,Why is everyone panicking about the heat in Odisha? It's always like this.,-1,1.42,5.6,7366
+ID_0753,2023-01-12,Delhi,Climate change is just a hoax to stop development in Delhi.,-1,2.81,-10.5,5389
+ID_0754,2023-12-13,Kerala,Supporting green initiatives for a better future in Kerala.,1,2.59,-11.6,5715
+ID_0755,2023-01-29,West Bengal,Why is everyone panicking about the heat in West Bengal? It's always like this.,-1,1.31,1.3,419
+ID_0756,2023-07-27,Maharashtra,Climate change is just a hoax to stop development in Maharashtra.,-1,3.5,-7.3,2624
+ID_0757,2023-08-05,Maharashtra,The renewable energy shift in Maharashtra is amazing! #ClimateAction,1,2.91,-17.2,720
+ID_0758,2024-01-26,Gujarat,Discussing climate policies at the local meet in Gujarat.,0,3.59,-4.3,2504
+ID_0759,2024-03-19,Kerala,Solar power adoption is rising in Kerala. Great news!,1,1.47,-1.6,2915
+ID_0760,2023-01-09,Maharashtra,Temperature today in Maharashtra is quite normal.,0,0.82,5.0,6912
+ID_0761,2023-10-03,West Bengal,Discussing climate policies at the local meet in West Bengal.,0,1.67,-9.0,1431
+ID_0762,2023-12-25,Nagaland,Solar power adoption is rising in Nagaland. Great news!,1,4.48,-9.9,2356
+ID_0763,2023-06-20,Manipur,New environmental report released for Manipur.,0,2.23,6.8,7449
+ID_0764,2023-10-26,Gujarat,Solar power adoption is rising in Gujarat. Great news!,1,-0.32,-0.9,5331
+ID_0765,2023-05-29,Madhya Pradesh,Supporting green initiatives for a better future in Madhya Pradesh.,1,3.27,-1.5,476
+ID_0766,2024-01-04,Delhi,Observation on weather changes in Delhi.,0,3.71,-9.7,2611
+ID_0767,2023-04-19,Chhattisgarh,Temperature today in Chhattisgarh is quite normal.,0,1.26,19.8,6271
+ID_0768,2023-04-05,Tamil Nadu,Waste of money on green energy in Tamil Nadu. We need industry first.,-1,0.99,17.0,7372
+ID_0769,2023-09-10,Sikkim,New environmental report released for Sikkim.,0,2.72,-3.3,675
+ID_0770,2023-02-24,Chhattisgarh,Solar power adoption is rising in Chhattisgarh. Great news!,1,0.01,2.7,9003
+ID_0771,2023-06-07,Karnataka,Observation on weather changes in Karnataka.,0,2.52,-9.0,6468
+ID_0772,2024-02-14,Chhattisgarh,New environmental report released for Chhattisgarh.,0,-0.25,4.7,1424
+ID_0773,2023-05-25,Telangana,Supporting green initiatives for a better future in Telangana.,1,2.27,14.0,9402
+ID_0774,2023-01-02,Mizoram,We need to plant more trees in Mizoram to fight global warming.,1,-0.8,-0.1,9478
+ID_0775,2023-02-10,Uttar Pradesh,New environmental report released for Uttar Pradesh.,0,-0.87,-9.9,1021
+ID_0776,2023-09-24,Maharashtra,The renewable energy shift in Maharashtra is amazing! #ClimateAction,1,0.04,1.3,1463
+ID_0777,2024-02-02,West Bengal,Waste of money on green energy in West Bengal. We need industry first.,-1,2.66,-0.4,6998
+ID_0778,2024-01-09,Maharashtra,We need to plant more trees in Maharashtra to fight global warming.,1,2.18,-1.5,5842
+ID_0779,2023-10-23,Tamil Nadu,Solar power adoption is rising in Tamil Nadu. Great news!,1,0.97,-13.9,9326
+ID_0780,2023-01-29,Odisha,Observation on weather changes in Odisha.,0,0.04,12.3,8738
+ID_0781,2023-08-14,Meghalaya,Temperature today in Meghalaya is quite normal.,0,-0.58,-11.7,1244
+ID_0782,2023-09-26,Tripura,"I don't believe climate change is real, Tripura is just as hot as usual.",-1,2.97,5.5,4097
+ID_0783,2023-03-07,Mizoram,The renewable energy shift in Mizoram is amazing! #ClimateAction,1,2.41,-0.1,6096
+ID_0784,2023-01-25,Bihar,Why is everyone panicking about the heat in Bihar? It's always like this.,-1,0.38,16.4,1920
+ID_0785,2023-10-18,Delhi,"I don't believe climate change is real, Delhi is just as hot as usual.",-1,1.0,17.9,2721
+ID_0786,2023-08-07,Maharashtra,We need to plant more trees in Maharashtra to fight global warming.,1,2.71,1.1,2750
+ID_0787,2024-03-13,Bihar,The renewable energy shift in Bihar is amazing! #ClimateAction,1,-0.84,-4.0,4200
+ID_0788,2023-06-19,Goa,Rainfall patterns in Goa have been steady this month.,0,-0.74,10.0,410
+ID_0789,2023-12-11,Himachal Pradesh,We need to plant more trees in Himachal Pradesh to fight global warming.,1,-0.72,-8.4,1481
+ID_0790,2023-04-21,Karnataka,Climate change is just a hoax to stop development in Karnataka.,-1,-0.6,4.1,8141
+ID_0791,2023-02-09,Tamil Nadu,Discussing climate policies at the local meet in Tamil Nadu.,0,1.25,18.7,3283
+ID_0792,2023-09-05,Telangana,Climate change awareness is increasing among youth in Telangana.,1,3.87,-4.5,4095
+ID_0793,2024-03-15,Goa,"Ignore the 'experts', Goa's weather is perfectly fine.",-1,4.12,-18.3,2813
+ID_0794,2023-03-18,Madhya Pradesh,New environmental report released for Madhya Pradesh.,0,1.83,15.8,7818
+ID_0795,2023-03-10,Punjab,"Ignore the 'experts', Punjab's weather is perfectly fine.",-1,0.32,13.8,8213
+ID_0796,2024-03-11,Rajasthan,Climate change awareness is increasing among youth in Rajasthan.,1,2.25,15.3,7862
+ID_0797,2024-03-09,Tamil Nadu,Climate change is just a hoax to stop development in Tamil Nadu.,-1,0.87,9.3,1695
+ID_0798,2023-02-04,Gujarat,Supporting green initiatives for a better future in Gujarat.,1,4.49,-0.2,1637
+ID_0799,2023-09-09,Tamil Nadu,Temperature today in Tamil Nadu is quite normal.,0,0.71,15.6,3601
+ID_0800,2023-04-13,Meghalaya,Climate change awareness is increasing among youth in Meghalaya.,1,3.44,-16.1,9466
+ID_0801,2023-10-27,Punjab,Climate change awareness is increasing among youth in Punjab.,1,4.45,-5.7,8575
+ID_0802,2023-02-24,Haryana,Temperature today in Haryana is quite normal.,0,1.68,3.0,5850
+ID_0803,2023-07-02,Madhya Pradesh,Solar power adoption is rising in Madhya Pradesh. Great news!,1,0.88,17.0,4191
+ID_0804,2023-02-10,Andhra Pradesh,"Ignore the 'experts', Andhra Pradesh's weather is perfectly fine.",-1,4.46,13.1,9140
+ID_0805,2023-02-13,Punjab,Climate change awareness is increasing among youth in Punjab.,1,0.62,-0.8,1361
+ID_0806,2023-11-20,West Bengal,Climate change is just a hoax to stop development in West Bengal.,-1,4.39,13.3,914
+ID_0807,2023-06-11,Karnataka,"Ignore the 'experts', Karnataka's weather is perfectly fine.",-1,1.0,-19.1,174
+ID_0808,2023-07-02,Sikkim,Climate change awareness is increasing among youth in Sikkim.,1,2.06,-7.3,2943
+ID_0809,2023-08-23,Mizoram,"I don't believe climate change is real, Mizoram is just as hot as usual.",-1,1.43,-17.5,4548
+ID_0810,2023-12-13,Nagaland,Climate change awareness is increasing among youth in Nagaland.,1,1.51,4.2,2302
+ID_0811,2023-04-02,Chhattisgarh,The renewable energy shift in Chhattisgarh is amazing! #ClimateAction,1,3.22,-17.7,6666
+ID_0812,2023-11-11,Uttar Pradesh,New environmental report released for Uttar Pradesh.,0,4.17,-1.8,356
+ID_0813,2023-09-14,Arunachal Pradesh,"Ignore the 'experts', Arunachal Pradesh's weather is perfectly fine.",-1,2.25,6.7,1037
+ID_0814,2024-02-06,Andhra Pradesh,"I don't believe climate change is real, Andhra Pradesh is just as hot as usual.",-1,4.45,13.3,7060
+ID_0815,2024-02-14,Rajasthan,"Ignore the 'experts', Rajasthan's weather is perfectly fine.",-1,-0.65,10.4,5838
+ID_0816,2023-07-01,Mizoram,Why is everyone panicking about the heat in Mizoram? It's always like this.,-1,1.33,-2.0,2157
+ID_0817,2023-11-08,Delhi,Why is everyone panicking about the heat in Delhi? It's always like this.,-1,0.06,5.3,4739
+ID_0818,2023-11-22,Telangana,Climate change awareness is increasing among youth in Telangana.,1,-0.28,11.9,3249
+ID_0819,2023-07-10,Andhra Pradesh,Discussing climate policies at the local meet in Andhra Pradesh.,0,-0.9,-7.6,9726
+ID_0820,2024-02-06,Jharkhand,"Ignore the 'experts', Jharkhand's weather is perfectly fine.",-1,0.26,1.3,7110
+ID_0821,2023-03-03,Meghalaya,"I don't believe climate change is real, Meghalaya is just as hot as usual.",-1,4.21,10.4,1515
+ID_0822,2023-03-21,Gujarat,Discussing climate policies at the local meet in Gujarat.,0,0.96,6.3,8187
+ID_0823,2023-12-17,Manipur,"Ignore the 'experts', Manipur's weather is perfectly fine.",-1,1.23,18.4,9159
+ID_0824,2023-09-23,Uttar Pradesh,Waste of money on green energy in Uttar Pradesh. We need industry first.,-1,3.21,-10.0,9934
+ID_0825,2023-08-19,Nagaland,Waste of money on green energy in Nagaland. We need industry first.,-1,3.23,1.0,4847
+ID_0826,2023-08-10,Uttarakhand,"Ignore the 'experts', Uttarakhand's weather is perfectly fine.",-1,-0.17,-16.2,5212
+ID_0827,2023-07-22,Assam,Climate change is just a hoax to stop development in Assam.,-1,1.2,-15.6,4654
+ID_0828,2023-03-07,Haryana,Temperature today in Haryana is quite normal.,0,0.7,8.2,9292
+ID_0829,2023-02-02,Sikkim,Discussing climate policies at the local meet in Sikkim.,0,-0.71,0.4,8330
+ID_0830,2023-06-05,Kerala,Climate change is just a hoax to stop development in Kerala.,-1,1.88,-3.6,6977
+ID_0831,2023-04-18,Jharkhand,"Ignore the 'experts', Jharkhand's weather is perfectly fine.",-1,3.02,-1.5,3432
+ID_0832,2023-08-29,Uttarakhand,Solar power adoption is rising in Uttarakhand. Great news!,1,-0.06,-0.6,8458
+ID_0833,2024-03-18,Sikkim,"I don't believe climate change is real, Sikkim is just as hot as usual.",-1,3.86,-12.5,7563
+ID_0834,2023-11-30,Haryana,Why is everyone panicking about the heat in Haryana? It's always like this.,-1,2.01,-6.4,9480
+ID_0835,2023-03-27,Manipur,The renewable energy shift in Manipur is amazing! #ClimateAction,1,3.63,-19.2,4562
+ID_0836,2023-11-22,Goa,Rainfall patterns in Goa have been steady this month.,0,-0.28,-15.8,1164
+ID_0837,2023-11-26,West Bengal,"I don't believe climate change is real, West Bengal is just as hot as usual.",-1,2.62,0.2,1732
+ID_0838,2023-09-22,Nagaland,We need to plant more trees in Nagaland to fight global warming.,1,3.64,19.5,9445
+ID_0839,2023-01-15,Sikkim,New environmental report released for Sikkim.,0,0.75,3.3,4987
+ID_0840,2023-01-15,Chhattisgarh,Observation on weather changes in Chhattisgarh.,0,2.05,-12.2,1696
+ID_0841,2023-02-08,Assam,Climate change is just a hoax to stop development in Assam.,-1,-0.07,17.4,5949
+ID_0842,2023-09-10,Punjab,Solar power adoption is rising in Punjab. Great news!,1,3.42,-1.2,4931
+ID_0843,2023-08-01,Tamil Nadu,We need to plant more trees in Tamil Nadu to fight global warming.,1,-0.9,11.6,7859
+ID_0844,2024-01-06,Delhi,Supporting green initiatives for a better future in Delhi.,1,2.56,-5.8,6465
+ID_0845,2023-02-11,Manipur,"Ignore the 'experts', Manipur's weather is perfectly fine.",-1,4.14,1.6,6206
+ID_0846,2023-05-30,Himachal Pradesh,Discussing climate policies at the local meet in Himachal Pradesh.,0,3.87,4.5,7278
+ID_0847,2023-03-05,Manipur,Climate change awareness is increasing among youth in Manipur.,1,2.47,4.0,4340
+ID_0848,2023-06-02,Himachal Pradesh,The renewable energy shift in Himachal Pradesh is amazing! #ClimateAction,1,4.31,-2.0,9851
+ID_0849,2024-01-23,Nagaland,Supporting green initiatives for a better future in Nagaland.,1,2.61,7.8,9999
+ID_0850,2023-08-25,Meghalaya,Why is everyone panicking about the heat in Meghalaya? It's always like this.,-1,3.4,5.4,2483
+ID_0851,2023-11-28,Kerala,Observation on weather changes in Kerala.,0,-0.17,13.6,1628
+ID_0852,2023-12-04,Rajasthan,Observation on weather changes in Rajasthan.,0,-0.82,-5.1,5765
+ID_0853,2023-12-27,Arunachal Pradesh,The renewable energy shift in Arunachal Pradesh is amazing! #ClimateAction,1,0.8,-10.6,8897
+ID_0854,2023-03-07,Andhra Pradesh,New environmental report released for Andhra Pradesh.,0,2.78,8.1,4821
+ID_0855,2023-08-08,Gujarat,New environmental report released for Gujarat.,0,1.94,-19.6,9368
+ID_0856,2023-06-21,Mizoram,Rainfall patterns in Mizoram have been steady this month.,0,0.65,-19.1,3480
+ID_0857,2023-04-23,Gujarat,"Ignore the 'experts', Gujarat's weather is perfectly fine.",-1,1.97,2.5,3821
+ID_0858,2024-03-21,West Bengal,Waste of money on green energy in West Bengal. We need industry first.,-1,1.45,9.7,6736
+ID_0859,2024-03-06,Karnataka,Climate change awareness is increasing among youth in Karnataka.,1,3.19,13.3,4078
+ID_0860,2023-08-14,Rajasthan,Discussing climate policies at the local meet in Rajasthan.,0,3.47,-10.6,1183
+ID_0861,2023-11-02,Madhya Pradesh,Discussing climate policies at the local meet in Madhya Pradesh.,0,4.14,12.7,1076
+ID_0862,2023-08-31,Rajasthan,"I don't believe climate change is real, Rajasthan is just as hot as usual.",-1,2.08,10.5,4067
+ID_0863,2023-06-14,Chhattisgarh,Waste of money on green energy in Chhattisgarh. We need industry first.,-1,1.52,7.7,5036
+ID_0864,2024-02-09,Manipur,The renewable energy shift in Manipur is amazing! #ClimateAction,1,2.02,17.7,2701
+ID_0865,2023-01-03,Karnataka,Waste of money on green energy in Karnataka. We need industry first.,-1,1.96,14.1,6516
+ID_0866,2023-10-01,Telangana,Temperature today in Telangana is quite normal.,0,3.17,9.5,9384
+ID_0867,2024-03-16,Delhi,Solar power adoption is rising in Delhi. Great news!,1,2.48,19.4,7720
+ID_0868,2024-02-11,West Bengal,The renewable energy shift in West Bengal is amazing! #ClimateAction,1,3.5,-9.0,7626
+ID_0869,2023-11-27,Himachal Pradesh,Waste of money on green energy in Himachal Pradesh. We need industry first.,-1,2.49,-13.0,3568
+ID_0870,2023-03-07,Punjab,"Ignore the 'experts', Punjab's weather is perfectly fine.",-1,2.94,15.4,8702
+ID_0871,2023-06-26,Maharashtra,Solar power adoption is rising in Maharashtra. Great news!,1,0.78,18.3,173
+ID_0872,2023-12-04,Tripura,Climate change is just a hoax to stop development in Tripura.,-1,-0.98,-8.6,6922
+ID_0873,2023-02-23,Assam,We need to plant more trees in Assam to fight global warming.,1,1.99,3.1,5444
+ID_0874,2023-10-19,Rajasthan,"I don't believe climate change is real, Rajasthan is just as hot as usual.",-1,1.46,-14.6,606
+ID_0875,2023-04-26,Nagaland,Discussing climate policies at the local meet in Nagaland.,0,-0.62,-0.7,2056
+ID_0876,2023-10-01,Chhattisgarh,Waste of money on green energy in Chhattisgarh. We need industry first.,-1,3.3,6.5,8281
+ID_0877,2023-02-24,Uttarakhand,Waste of money on green energy in Uttarakhand. We need industry first.,-1,2.1,8.9,9463
+ID_0878,2024-01-02,Himachal Pradesh,"Ignore the 'experts', Himachal Pradesh's weather is perfectly fine.",-1,2.96,7.0,5671
+ID_0879,2024-01-21,West Bengal,Climate change awareness is increasing among youth in West Bengal.,1,1.85,2.9,3080
+ID_0880,2023-01-31,Manipur,The renewable energy shift in Manipur is amazing! #ClimateAction,1,1.41,17.5,3390
+ID_0881,2023-02-04,Tripura,Solar power adoption is rising in Tripura. Great news!,1,0.95,0.9,9158
+ID_0882,2023-07-13,Rajasthan,Rainfall patterns in Rajasthan have been steady this month.,0,1.16,17.3,5939
+ID_0883,2023-06-03,Arunachal Pradesh,Supporting green initiatives for a better future in Arunachal Pradesh.,1,1.43,-13.0,4220
+ID_0884,2023-12-08,Bihar,Climate change awareness is increasing among youth in Bihar.,1,0.18,-16.1,4219
+ID_0885,2023-01-06,Assam,Why is everyone panicking about the heat in Assam? It's always like this.,-1,2.51,-13.0,7978
+ID_0886,2024-01-28,Manipur,Why is everyone panicking about the heat in Manipur? It's always like this.,-1,0.09,-0.7,2505
+ID_0887,2023-06-13,Arunachal Pradesh,Temperature today in Arunachal Pradesh is quite normal.,0,2.4,14.8,9726
+ID_0888,2023-04-30,Odisha,Temperature today in Odisha is quite normal.,0,0.18,18.9,3270
+ID_0889,2023-12-18,Uttar Pradesh,Discussing climate policies at the local meet in Uttar Pradesh.,0,4.39,-2.0,5484
+ID_0890,2024-02-13,Assam,"I don't believe climate change is real, Assam is just as hot as usual.",-1,3.95,-19.6,6755
+ID_0891,2023-09-13,Tripura,Temperature today in Tripura is quite normal.,0,1.93,1.3,9238
+ID_0892,2023-06-13,Manipur,Solar power adoption is rising in Manipur. Great news!,1,3.66,-13.6,9193
+ID_0893,2023-12-23,Delhi,"Ignore the 'experts', Delhi's weather is perfectly fine.",-1,-0.37,3.9,3150
+ID_0894,2023-11-18,Uttarakhand,"I don't believe climate change is real, Uttarakhand is just as hot as usual.",-1,2.02,0.4,6866
+ID_0895,2023-01-09,Arunachal Pradesh,Observation on weather changes in Arunachal Pradesh.,0,1.41,-12.0,289
+ID_0896,2024-01-23,Manipur,We need to plant more trees in Manipur to fight global warming.,1,2.47,-0.3,3595
+ID_0897,2024-03-14,Assam,Rainfall patterns in Assam have been steady this month.,0,-0.92,16.3,2048
+ID_0898,2024-03-20,Jharkhand,Climate change awareness is increasing among youth in Jharkhand.,1,2.0,2.4,4899
+ID_0899,2023-03-02,Punjab,Temperature today in Punjab is quite normal.,0,-0.87,-13.4,8614
+ID_0900,2023-02-14,Goa,Why is everyone panicking about the heat in Goa? It's always like this.,-1,2.75,2.8,8532
+ID_0901,2023-03-20,Uttarakhand,New environmental report released for Uttarakhand.,0,3.26,1.4,1615
+ID_0902,2023-01-13,Nagaland,Climate change awareness is increasing among youth in Nagaland.,1,1.19,-13.9,2164
+ID_0903,2023-11-10,Uttarakhand,Rainfall patterns in Uttarakhand have been steady this month.,0,-0.96,-2.0,5221
+ID_0904,2023-02-25,Tripura,Discussing climate policies at the local meet in Tripura.,0,4.3,14.6,1243
+ID_0905,2023-02-24,Odisha,Observation on weather changes in Odisha.,0,-0.22,-10.3,2758
+ID_0906,2024-02-12,Telangana,Solar power adoption is rising in Telangana. Great news!,1,4.02,-18.9,4518
+ID_0907,2023-03-09,West Bengal,We need to plant more trees in West Bengal to fight global warming.,1,1.87,-0.6,4362
+ID_0908,2023-02-04,Odisha,Why is everyone panicking about the heat in Odisha? It's always like this.,-1,1.35,-2.8,9588
+ID_0909,2024-01-18,Nagaland,We need to plant more trees in Nagaland to fight global warming.,1,2.29,9.3,9908
+ID_0910,2023-01-12,Uttar Pradesh,Climate change is just a hoax to stop development in Uttar Pradesh.,-1,-0.49,14.2,4643
+ID_0911,2024-01-12,West Bengal,New environmental report released for West Bengal.,0,2.17,-1.5,9016
+ID_0912,2023-11-29,West Bengal,Climate change awareness is increasing among youth in West Bengal.,1,-0.25,-1.1,8711
+ID_0913,2023-11-04,Kerala,The renewable energy shift in Kerala is amazing! #ClimateAction,1,-0.55,-15.3,5289
+ID_0914,2024-01-17,West Bengal,Temperature today in West Bengal is quite normal.,0,-0.31,9.8,7376
+ID_0915,2023-08-19,West Bengal,"Ignore the 'experts', West Bengal's weather is perfectly fine.",-1,2.98,-2.3,6494
+ID_0916,2023-12-09,Tamil Nadu,"Ignore the 'experts', Tamil Nadu's weather is perfectly fine.",-1,-0.31,-2.4,2100
+ID_0917,2024-01-30,Maharashtra,Discussing climate policies at the local meet in Maharashtra.,0,3.06,16.1,217
+ID_0918,2023-06-27,Mizoram,Observation on weather changes in Mizoram.,0,1.32,17.3,2517
+ID_0919,2024-01-16,Delhi,Discussing climate policies at the local meet in Delhi.,0,1.55,-7.1,7619
+ID_0920,2023-12-06,Arunachal Pradesh,Rainfall patterns in Arunachal Pradesh have been steady this month.,0,3.22,-2.1,8785
+ID_0921,2024-03-15,Jharkhand,Rainfall patterns in Jharkhand have been steady this month.,0,3.16,-3.6,5831
+ID_0922,2023-05-02,Madhya Pradesh,New environmental report released for Madhya Pradesh.,0,1.41,-16.3,339
+ID_0923,2023-07-26,Haryana,Climate change awareness is increasing among youth in Haryana.,1,1.42,17.3,8459
+ID_0924,2023-01-14,Kerala,Solar power adoption is rising in Kerala. Great news!,1,2.6,-17.1,3193
+ID_0925,2024-01-15,Haryana,Temperature today in Haryana is quite normal.,0,-0.32,-4.9,9029
+ID_0926,2024-02-29,Maharashtra,Climate change is just a hoax to stop development in Maharashtra.,-1,0.32,-9.3,1113
+ID_0927,2023-07-21,Chhattisgarh,Waste of money on green energy in Chhattisgarh. We need industry first.,-1,0.31,-6.4,1972
+ID_0928,2024-02-09,Odisha,Rainfall patterns in Odisha have been steady this month.,0,-0.7,-14.1,4997
+ID_0929,2023-08-09,Tamil Nadu,Temperature today in Tamil Nadu is quite normal.,0,1.79,-8.1,7385
+ID_0930,2023-02-01,Uttarakhand,Climate change is just a hoax to stop development in Uttarakhand.,-1,0.49,16.9,855
+ID_0931,2023-08-26,Maharashtra,Supporting green initiatives for a better future in Maharashtra.,1,0.81,-9.1,7150
+ID_0932,2023-11-21,Manipur,Discussing climate policies at the local meet in Manipur.,0,0.68,-6.4,6468
+ID_0933,2023-12-25,Haryana,Why is everyone panicking about the heat in Haryana? It's always like this.,-1,1.05,1.2,5908
+ID_0934,2024-02-24,Andhra Pradesh,Observation on weather changes in Andhra Pradesh.,0,3.2,9.0,3305
+ID_0935,2023-08-16,Odisha,Temperature today in Odisha is quite normal.,0,-0.76,10.4,8461
+ID_0936,2023-02-19,Punjab,"Ignore the 'experts', Punjab's weather is perfectly fine.",-1,2.55,0.0,998
+ID_0937,2023-07-05,Rajasthan,"Ignore the 'experts', Rajasthan's weather is perfectly fine.",-1,1.88,-8.3,1216
+ID_0938,2023-01-19,Maharashtra,Supporting green initiatives for a better future in Maharashtra.,1,2.53,18.9,8253
+ID_0939,2023-11-21,Maharashtra,Rainfall patterns in Maharashtra have been steady this month.,0,2.67,-18.5,9320
+ID_0940,2024-02-10,Bihar,Observation on weather changes in Bihar.,0,-0.63,-14.4,2310
+ID_0941,2023-11-29,Meghalaya,Climate change is just a hoax to stop development in Meghalaya.,-1,2.47,2.9,4319
+ID_0942,2024-01-08,Madhya Pradesh,"I don't believe climate change is real, Madhya Pradesh is just as hot as usual.",-1,3.24,10.4,1021
+ID_0943,2023-09-15,Nagaland,Solar power adoption is rising in Nagaland. Great news!,1,4.18,13.5,7568
+ID_0944,2023-03-18,Nagaland,Why is everyone panicking about the heat in Nagaland? It's always like this.,-1,3.22,1.7,8548
+ID_0945,2023-11-14,Andhra Pradesh,We need to plant more trees in Andhra Pradesh to fight global warming.,1,-0.47,-0.7,814
+ID_0946,2024-01-09,Delhi,Why is everyone panicking about the heat in Delhi? It's always like this.,-1,2.35,6.1,8208
+ID_0947,2023-08-12,Mizoram,Discussing climate policies at the local meet in Mizoram.,0,0.19,-9.8,7570
+ID_0948,2023-03-03,Madhya Pradesh,"Ignore the 'experts', Madhya Pradesh's weather is perfectly fine.",-1,1.91,9.2,4390
+ID_0949,2023-05-01,Manipur,Temperature today in Manipur is quite normal.,0,1.36,-14.2,4762
+ID_0950,2023-01-20,Assam,Rainfall patterns in Assam have been steady this month.,0,-0.19,-15.1,5864
+ID_0951,2023-05-18,Goa,Climate change is just a hoax to stop development in Goa.,-1,0.78,-11.5,5798
+ID_0952,2023-07-04,Bihar,New environmental report released for Bihar.,0,2.83,-11.5,1730
+ID_0953,2023-09-05,Telangana,Observation on weather changes in Telangana.,0,0.28,0.3,2859
+ID_0954,2023-04-01,Goa,Waste of money on green energy in Goa. We need industry first.,-1,1.78,-2.6,4159
+ID_0955,2024-03-02,Meghalaya,Climate change is just a hoax to stop development in Meghalaya.,-1,3.71,-7.1,9924
+ID_0956,2023-05-25,Manipur,Waste of money on green energy in Manipur. We need industry first.,-1,3.89,4.8,4211
+ID_0957,2023-08-21,West Bengal,Supporting green initiatives for a better future in West Bengal.,1,2.62,11.7,8063
+ID_0958,2024-02-09,Uttar Pradesh,Climate change awareness is increasing among youth in Uttar Pradesh.,1,1.1,9.8,2808
+ID_0959,2023-10-26,Mizoram,Discussing climate policies at the local meet in Mizoram.,0,0.79,11.8,4655
+ID_0960,2023-12-05,Manipur,Solar power adoption is rising in Manipur. Great news!,1,3.08,-13.4,2797
+ID_0961,2024-03-22,Tripura,Why is everyone panicking about the heat in Tripura? It's always like this.,-1,1.05,5.9,8047
+ID_0962,2024-01-11,Nagaland,Climate change awareness is increasing among youth in Nagaland.,1,0.47,9.5,9502
+ID_0963,2024-03-12,West Bengal,Climate change is just a hoax to stop development in West Bengal.,-1,3.56,-9.1,2216
+ID_0964,2024-02-04,Kerala,Solar power adoption is rising in Kerala. Great news!,1,0.31,19.8,2830
+ID_0965,2023-03-02,Odisha,Waste of money on green energy in Odisha. We need industry first.,-1,2.84,-13.7,4931
+ID_0966,2023-08-15,Uttarakhand,"I don't believe climate change is real, Uttarakhand is just as hot as usual.",-1,3.53,-1.8,4323
+ID_0967,2024-01-18,Arunachal Pradesh,Temperature today in Arunachal Pradesh is quite normal.,0,3.25,7.5,8522
+ID_0968,2023-10-11,Haryana,Climate change awareness is increasing among youth in Haryana.,1,1.96,14.8,9259
+ID_0969,2024-03-01,Chhattisgarh,Waste of money on green energy in Chhattisgarh. We need industry first.,-1,1.3,6.5,9251
+ID_0970,2024-03-21,Mizoram,Climate change is just a hoax to stop development in Mizoram.,-1,0.88,-9.7,270
+ID_0971,2023-06-11,Goa,Supporting green initiatives for a better future in Goa.,1,2.18,-0.0,5282
+ID_0972,2023-03-08,West Bengal,Climate change is just a hoax to stop development in West Bengal.,-1,1.62,13.1,3657
+ID_0973,2023-06-15,Assam,New environmental report released for Assam.,0,3.5,-2.2,5764
+ID_0974,2023-03-01,Uttar Pradesh,The renewable energy shift in Uttar Pradesh is amazing! #ClimateAction,1,1.2,1.6,3495
+ID_0975,2024-02-13,Arunachal Pradesh,Temperature today in Arunachal Pradesh is quite normal.,0,0.05,-6.6,4611
+ID_0976,2023-03-23,Delhi,Why is everyone panicking about the heat in Delhi? It's always like this.,-1,2.21,-9.8,6155
+ID_0977,2024-02-23,Sikkim,Discussing climate policies at the local meet in Sikkim.,0,-0.66,-17.3,4598
+ID_0978,2023-11-05,Manipur,Observation on weather changes in Manipur.,0,2.88,13.8,9454
+ID_0979,2023-09-02,Goa,Waste of money on green energy in Goa. We need industry first.,-1,3.05,-6.6,1066
+ID_0980,2023-11-28,Punjab,The renewable energy shift in Punjab is amazing! #ClimateAction,1,-0.33,5.9,9003
+ID_0981,2023-11-16,Kerala,Supporting green initiatives for a better future in Kerala.,1,-0.91,5.4,521
+ID_0982,2023-05-23,Delhi,Why is everyone panicking about the heat in Delhi? It's always like this.,-1,2.1,5.0,8168
+ID_0983,2023-07-04,Himachal Pradesh,Waste of money on green energy in Himachal Pradesh. We need industry first.,-1,-0.54,15.4,1060
+ID_0984,2023-11-10,Himachal Pradesh,Rainfall patterns in Himachal Pradesh have been steady this month.,0,1.3,-3.7,7030
+ID_0985,2023-06-01,Andhra Pradesh,The renewable energy shift in Andhra Pradesh is amazing! #ClimateAction,1,1.87,-13.5,9639
+ID_0986,2023-08-14,Odisha,Climate change awareness is increasing among youth in Odisha.,1,-0.98,15.3,8261
+ID_0987,2023-02-16,Uttar Pradesh,Supporting green initiatives for a better future in Uttar Pradesh.,1,1.21,3.1,6049
+ID_0988,2024-03-24,Odisha,Waste of money on green energy in Odisha. We need industry first.,-1,3.21,13.4,951
+ID_0989,2023-03-06,Tripura,Climate change is just a hoax to stop development in Tripura.,-1,-0.08,-13.9,7688
+ID_0990,2023-01-12,Himachal Pradesh,Climate change awareness is increasing among youth in Himachal Pradesh.,1,2.36,16.5,6130
+ID_0991,2023-06-08,Sikkim,"I don't believe climate change is real, Sikkim is just as hot as usual.",-1,1.58,-12.2,2072
+ID_0992,2023-04-22,Chhattisgarh,Climate change awareness is increasing among youth in Chhattisgarh.,1,-0.17,-19.5,8491
+ID_0993,2023-11-26,Assam,Solar power adoption is rising in Assam. Great news!,1,0.31,4.0,6610
+ID_0994,2023-05-16,Haryana,Solar power adoption is rising in Haryana. Great news!,1,-0.87,13.0,1878
+ID_0995,2024-01-07,Uttarakhand,New environmental report released for Uttarakhand.,0,1.31,11.1,3317
+ID_0996,2023-03-29,Punjab,Observation on weather changes in Punjab.,0,0.56,14.6,1378
+ID_0997,2024-01-25,Nagaland,Climate change awareness is increasing among youth in Nagaland.,1,3.37,3.5,222
+ID_0998,2023-03-07,Mizoram,New environmental report released for Mizoram.,0,1.56,17.7,6140
+ID_0999,2024-02-21,Meghalaya,Rainfall patterns in Meghalaya have been steady this month.,0,-0.5,3.3,8926
+ID_1000,2023-03-09,Delhi,The renewable energy shift in Delhi is amazing! #ClimateAction,1,0.55,9.2,3908
